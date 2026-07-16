@@ -1,6 +1,7 @@
 report_palette <- list(primary = "#176B65", dark = "#0B514B", pale = "#E8F3F1", warning = "#FFF3CD", border = "#D9E4E2", text = "#1F2933")
 report_brand <- "Seroprev Sample Size Calculator"
-report_copyright <- "UCRC Data Science Unit · Copyright 2026 · ucrcdatascience@icermali.org"
+report_author <- "Dr Fousseyni KANE · fouskane@icermali.org · +223 74544044"
+report_copyright <- paste(report_author, "· UCRC Data Science Unit · Copyright 2026 · ucrcdatascience@icermali.org")
 report_labels <- function(language = c("fr", "en")) {
   language <- match.arg(language)
   if (language == "en") return(list(generated = "Generated on", summary = "Executive summary", limits = "Limitations and traceability", note = "Precision-based assessment and power-based assessment are presented separately. Weights remain theoretical until observed counts are available."))
@@ -11,7 +12,7 @@ safe_sheet_name <- function(x) substr(gsub("[\\[\\]:*?/\\\\]", "_", x), 1, 31)
 
 export_results_excel <- function(path, results, language = "fr", title = report_brand) {
   if (!requireNamespace("openxlsx", quietly = TRUE)) stop("Le package openxlsx est requis pour l'export Excel.", call. = FALSE)
-  wb <- openxlsx::createWorkbook(creator = "BamakoSeroSampleDesigner")
+  wb <- openxlsx::createWorkbook(creator = report_author)
   openxlsx::modifyBaseFont(wb, fontSize = 10, fontName = "Aptos")
   title_style <- openxlsx::createStyle(fontName = "Aptos Display", fontSize = 16, textDecoration = "bold", fontColour = "#FFFFFF", fgFill = report_palette$primary, halign = "left", valign = "center")
   header_style <- openxlsx::createStyle(fontName = "Aptos", fontSize = 10, textDecoration = "bold", fontColour = "#FFFFFF", fgFill = report_palette$dark, halign = "center", valign = "center", border = "Bottom", borderColour = report_palette$border)

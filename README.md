@@ -69,8 +69,10 @@ docker run --rm -p 3838:3838 seroprev-sample-size-calculator
 
 La base intégrée est construite à partir du *Répertoire des localités du Mali 2023 (RGPH5)* de l’INSTAT. Voir `CENSUS_DATA_REVIEW_REQUIRED.md` pour la traçabilité. Les sites finaux doivent provenir du fichier d’étude final, et non du protocole historique.
 
-### Contact
+### Auteur et contact
 
+**Auteur : Dr Fousseyni KANE**  
+fouskane@icermali.org · +223 74544044  
 UCRC Data Science Unit — Copyright 2026 — ucrcdatascience@icermali.org
 
 ---
@@ -124,8 +126,10 @@ docker run --rm -p 3838:3838 seroprev-sample-size-calculator
 
 Open `http://localhost:3838`. Use HTTPS and authentication for shared deployments.
 
-### Population sources and contact
+### Author, population sources and contact
 
 The integrated database is based on the INSTAT *Répertoire des localités du Mali 2023 (RGPH5)*. See `CENSUS_DATA_REVIEW_REQUIRED.md` for provenance and limitations. Final study sites must come from the final study-site file rather than the historical protocol.
 
+**Author: Dr Fousseyni KANE**  
+fouskane@icermali.org · +223 74544044  
 UCRC Data Science Unit — Copyright 2026 — ucrcdatascience@icermali.org
