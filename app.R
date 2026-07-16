@@ -4,7 +4,6 @@ invisible(lapply(list.files("R",pattern="\\.R$",full.names=TRUE),source))
 
 census_geo <- tryCatch(load_census_geography_database(), error = function(e) data.frame(level=character(), geography=character()))
 geo_choices <- list(
-  site = tryCatch(unique(trimws(as.character(readxl::read_excel(file.path("data_processed", "r01_selected_sites.xlsx"))[[2]]))), error = function(e) character()),
   commune = unique(c(paste("Commune", c("I","II","III","IV","V","VI")), census_geo$geography[census_geo$level == "commune"])),
   cercle = sort(unique(census_geo$geography[census_geo$level == "cercle"])),
   region = sort(unique(census_geo$geography[census_geo$level == "region"])),
@@ -15,8 +14,8 @@ ui <- page_navbar(
   title="Seroprev Sample Size Calculator", theme=bs_theme(version=5,primary="#176B65"),
   nav_panel("Données", layout_sidebar(
     sidebar=tagList(
-      selectInput("geo_level", "Niveau géographique", c("Site / CSCom"="site", "Commune"="commune", "Cercle"="cercle", "Région"="region", "Mali"="pays")),
-      selectizeInput("geographies", "Zones/sites ciblés", choices=geo_choices$commune, selected=NULL, multiple=TRUE, options=list(create=TRUE, plugins=c("remove_button"))),
+      selectInput("geo_level", "Niveau géographique", c("Commune"="commune", "Cercle"="cercle", "Région"="region", "Mali"="pays"), selected="commune"),
+      selectizeInput("geographies", "Communes/zones ciblées", choices=geo_choices$commune, selected=NULL, multiple=TRUE, options=list(create=TRUE, plugins=c("remove_button"))),
       checkboxGroupInput("age_groups", "Tranches d'âge", choices=c("1-9","10-19","20-39","40-59","60-69","70-79","80+"), selected=c("1-9","10-19","20-39","40-59","60-69","70-79","80+")),
       helpText("Toutes les communes de Bamako sont affichées. Décochez simplement celles qui ne doivent pas entrer dans le calcul. Les dénominateurs sont construits automatiquement à partir de la base du recensement intégrée."),
       downloadButton("download_template_data","Voir le modèle de structure")
@@ -48,7 +47,7 @@ server <- function(input,output,session) {
   population <- reactive({
     targets <- trimws(input$geographies %||% character())
     targets <- targets[nzchar(targets)]
-    validate(need(length(targets) > 0, "Sélectionnez au moins une commune ou un site."))
+    validate(need(length(targets) > 0, "Sélectionnez au moins une commune ou une zone."))
     build_census_population(targets, input$age_groups, input$geo_level)
   })
   output$data_status <- renderUI({ div(class="alert alert-info","Aucune importation de données n'est nécessaire : les effectifs sont construits depuis la base censitaire intégrée.") })

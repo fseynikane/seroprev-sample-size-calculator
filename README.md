@@ -6,7 +6,7 @@
 
 **Seroprev Sample Size Calculator** est une application R Shiny développée par l’UCRC Data Science Unit pour planifier des enquêtes de séroprévalence. Elle calcule la taille d’échantillon, répartit l’échantillon par commune et tranche d’âge, sépare les évaluations de précision et de puissance, calcule les pondérations et produit des rapports Excel, Word et HTML.
 
-La base démographique intégrée s’appuie sur le recensement malien 2023. L’utilisateur peut sélectionner un site, une commune, un cercle, une région ou l’ensemble du Mali, ainsi que les tranches d’âge ciblées. Aucun chargement de données n’est obligatoire pour l’analyse standard.
+La base démographique intégrée s’appuie sur le recensement malien 2023. L’utilisateur peut sélectionner une commune, un cercle, une région ou l’ensemble du Mali, ainsi que les tranches d’âge ciblées. Aucun chargement de données n’est obligatoire pour l’analyse standard.
 
 ### Utilisation
 
@@ -83,7 +83,7 @@ UCRC Data Science Unit — Copyright 2026 — ucrcdatascience@icermali.org
 
 **Seroprev Sample Size Calculator** is an R Shiny application developed by the UCRC Data Science Unit for seroprevalence survey planning. It calculates sample sizes, allocates samples by commune and age group, separates precision and power assessments, calculates sampling weights, and generates Excel, Word, and HTML reports.
 
-The integrated population database is based on the 2023 Mali census. Users can select a site, commune, cercle, region, or the whole country, together with target age groups. No data upload is required for the standard analysis.
+The integrated population database is based on the 2023 Mali census. Users can select a commune, cercle, region, or the whole country, together with target age groups. No data upload is required for the standard analysis.
 
 ### Workflow
 
