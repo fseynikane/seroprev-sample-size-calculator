@@ -1,0 +1,7 @@
+.git
+.Rhistory
+.DS_Store
+tmp/
+reports/*.docx
+reports/*.xlsx
+reports/*.html

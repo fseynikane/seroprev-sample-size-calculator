@@ -1,0 +1,6 @@
+---
+title: "BamakoSeroSampleDesigner — rapport"
+output: html_document
+---
+
+Ce modèle est réservé aux résultats validés exportés par l'application. Les valeurs du recensement doivent être approuvées dans `CENSUS_DATA_REVIEW_REQUIRED.md`.

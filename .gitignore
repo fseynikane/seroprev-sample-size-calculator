@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+.Rproj.user/
+tmp/
+tools/node_modules
+*.inspect.ndjson
+reports/*.docx
+reports/*.xlsx
+reports/*.html
+data_raw/*.pdf
+data_raw/*.txt

@@ -1,0 +1,6 @@
+---
+title: "BamakoSeroSampleDesigner — rapport"
+format: html
+---
+
+Ce modèle est réservé aux résultats validés exportés par l'application.

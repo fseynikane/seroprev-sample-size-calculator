@@ -1,0 +1,995 @@
+level,geography,parent_region,parent_circle,population,male,female,census_year,source_pdf,source_page,extraction_method,validation_status
+region,Kayes,Kayes,,1815258,907890,907369,2023,repvila-rgph5_rgph.pdf,11,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Koulikoro,Koulikoro,,2224418,1125705,1098713,2023,repvila-rgph5_rgph.pdf,51,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Sikasso,Sikasso,,1512247,749381,762865,2023,repvila-rgph5_rgph.pdf,99,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Ségou,Ségou,,2421811,1214337,1207474,2023,repvila-rgph5_rgph.pdf,127,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Mopti,Mopti,,1087526,561184,526342,2023,repvila-rgph5_rgph.pdf,186,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Tombouctou,Tombouctou,,1047917,542674,505244,2023,repvila-rgph5_rgph.pdf,218,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Gao,Gao,,827614,425177,402437,2023,repvila-rgph5_rgph.pdf,267,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Kidal,Kidal,,82054,44583,37471,2023,repvila-rgph5_rgph.pdf,286,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Taoudenni,Taoudenni,,98984,54494,44490,2023,repvila-rgph5_rgph.pdf,297,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Menaka,Menaka,,314518,167774,146744,2023,repvila-rgph5_rgph.pdf,313,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Nioro,Nioro,,668831,328965,339867,2023,repvila-rgph5_rgph.pdf,327,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Kita,Kita,,672385,335985,336400,2023,repvila-rgph5_rgph.pdf,344,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Dioila,Dioila,,666756,333563,333193,2023,repvila-rgph5_rgph.pdf,362,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Nara,Nara,,303584,151879,151705,2023,repvila-rgph5_rgph.pdf,377,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Bougouni,Bougouni,,1549567,782847,766721,2023,repvila-rgph5_rgph.pdf,390,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Koutiala,Koutiala,,1153961,564885,589077,2023,repvila-rgph5_rgph.pdf,430,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,San,San,,809615,412378,397237,2023,repvila-rgph5_rgph.pdf,448,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Douentza,Douentza,,446179,228424,217755,2023,repvila-rgph5_rgph.pdf,481,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+region,Bandiagara,Bandiagara,,1270224,633290,636934,2023,repvila-rgph5_rgph.pdf,493,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+district,Bamako,District de Bamako,,4170005,2065375,2104629,2023,repvila-rgph5_rgph.pdf,534,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Ambidedi,Kayes,Ambidedi,94079,46117,47963,2023,repvila-rgph5_rgph.pdf,11,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Faleme,Kayes,Ambidedi,16186,8236,7950,2023,repvila-rgph5_rgph.pdf,11,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fegui,Kayes,Ambidedi,4904,2342,2562,2023,repvila-rgph5_rgph.pdf,11,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Guidimakan Keri Kaffo,Kayes,Ambidedi,25858,12315,13543,2023,repvila-rgph5_rgph.pdf,11,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kemene Tambo,Kayes,Ambidedi,24482,12180,12301,2023,repvila-rgph5_rgph.pdf,11,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sony,Kayes,Ambidedi,11819,5596,6223,2023,repvila-rgph5_rgph.pdf,12,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tafacirga,Kayes,Ambidedi,10830,5446,5384,2023,repvila-rgph5_rgph.pdf,12,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Aourou,Kayes,Aourou,113441,55076,58364,2023,repvila-rgph5_rgph.pdf,12,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Djelebou,Kayes,Aourou,34519,16419,18100,2023,repvila-rgph5_rgph.pdf,13,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Karakoro,Kayes,Aourou,26895,13084,13811,2023,repvila-rgph5_rgph.pdf,13,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koussane,Kayes,Aourou,35360,17327,18033,2023,repvila-rgph5_rgph.pdf,13,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sahel,Kayes,Aourou,16667,8246,8420,2023,repvila-rgph5_rgph.pdf,14,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Bafoulabe,Kayes,Bafoulabe,165879,83374,82505,2023,repvila-rgph5_rgph.pdf,15,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bafoulabe,Kayes,Bafoulabe,28503,14192,14310,2023,repvila-rgph5_rgph.pdf,15,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bamafele,Kayes,Bafoulabe,23541,11810,11731,2023,repvila-rgph5_rgph.pdf,16,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diokeli,Kayes,Bafoulabe,18046,9341,8705,2023,repvila-rgph5_rgph.pdf,17,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gounfan,Kayes,Bafoulabe,9490,4965,4525,2023,repvila-rgph5_rgph.pdf,18,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koundian,Kayes,Bafoulabe,15046,7719,7327,2023,repvila-rgph5_rgph.pdf,18,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Mahina,Kayes,Bafoulabe,33999,16877,17121,2023,repvila-rgph5_rgph.pdf,19,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niambia,Kayes,Bafoulabe,11249,5714,5535,2023,repvila-rgph5_rgph.pdf,20,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Oualia,Kayes,Bafoulabe,26006,12755,13251,2023,repvila-rgph5_rgph.pdf,21,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Diamou,Kayes,Diamou,33642,16571,17071,2023,repvila-rgph5_rgph.pdf,22,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diamou,Kayes,Diamou,19047,9424,9623,2023,repvila-rgph5_rgph.pdf,22,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Logo,Kayes,Diamou,14596,7147,7448,2023,repvila-rgph5_rgph.pdf,23,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kayes,Kayes,Kayes,425221,213263,211958,2023,repvila-rgph5_rgph.pdf,24,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bangassi,Kayes,Kayes,16136,8271,7865,2023,repvila-rgph5_rgph.pdf,24,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Colimbine,Kayes,Kayes,17520,8204,9317,2023,repvila-rgph5_rgph.pdf,24,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gory Gopela,Kayes,Kayes,12406,6077,6329,2023,repvila-rgph5_rgph.pdf,25,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Goumera,Kayes,Kayes,4885,2477,2408,2023,repvila-rgph5_rgph.pdf,25,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Hawa Dembaya,Kayes,Kayes,10200,5075,5125,2023,repvila-rgph5_rgph.pdf,25,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kayes,Kayes,Kayes,217943,110381,107563,2023,repvila-rgph5_rgph.pdf,25,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Khouloum,Kayes,Kayes,45062,22875,22187,2023,repvila-rgph5_rgph.pdf,26,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Liberte Dembaya,Kayes,Kayes,37619,19320,18299,2023,repvila-rgph5_rgph.pdf,26,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Samé Diomgoma,Kayes,Kayes,17496,8583,8913,2023,repvila-rgph5_rgph.pdf,27,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Séro Diamanou,Kayes,Kayes,35629,17191,18438,2023,repvila-rgph5_rgph.pdf,28,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Somankidy,Kayes,Kayes,10323,4808,5515,2023,repvila-rgph5_rgph.pdf,28,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kenieba,Kayes,Kenieba,432467,226740,205727,2023,repvila-rgph5_rgph.pdf,28,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Baye,Kayes,Kenieba,25925,13172,12753,2023,repvila-rgph5_rgph.pdf,28,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dabia,Kayes,Kenieba,40490,21436,19054,2023,repvila-rgph5_rgph.pdf,29,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dombia,Kayes,Kenieba,11992,6207,5786,2023,repvila-rgph5_rgph.pdf,30,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Falea,Kayes,Kenieba,23624,12148,11475,2023,repvila-rgph5_rgph.pdf,30,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Faraba,Kayes,Kenieba,23939,12042,11898,2023,repvila-rgph5_rgph.pdf,31,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Guenegore,Kayes,Kenieba,14995,7765,7230,2023,repvila-rgph5_rgph.pdf,31,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kassama,Kayes,Kenieba,29515,14951,14564,2023,repvila-rgph5_rgph.pdf,32,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kenieba,Kayes,Kenieba,95157,50163,44994,2023,repvila-rgph5_rgph.pdf,32,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kroukoto,Kayes,Kenieba,28728,14549,14179,2023,repvila-rgph5_rgph.pdf,33,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sagalo,Kayes,Kenieba,27619,13576,14043,2023,repvila-rgph5_rgph.pdf,34,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sitakilly,Kayes,Kenieba,110484,60732,49752,2023,repvila-rgph5_rgph.pdf,35,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Oussoubidiagna,Kayes,Oussoubidiagna,151396,72598,78798,2023,repvila-rgph5_rgph.pdf,35,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diakon,Kayes,Oussoubidiagna,38893,18352,20541,2023,repvila-rgph5_rgph.pdf,35,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diallan,Kayes,Oussoubidiagna,23158,11121,12037,2023,repvila-rgph5_rgph.pdf,36,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kontela,Kayes,Oussoubidiagna,28743,13817,14926,2023,repvila-rgph5_rgph.pdf,37,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sidibela,Kayes,Oussoubidiagna,10525,5056,5470,2023,repvila-rgph5_rgph.pdf,38,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tomora,Kayes,Oussoubidiagna,50077,24253,25824,2023,repvila-rgph5_rgph.pdf,38,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sadiola,Kayes,Sadiola,93893,48792,45101,2023,repvila-rgph5_rgph.pdf,40,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dialafara,Kayes,Sadiola,32322,16820,15501,2023,repvila-rgph5_rgph.pdf,40,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sadiola,Kayes,Sadiola,61571,31972,29599,2023,repvila-rgph5_rgph.pdf,41,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Segala,Kayes,Segala,97436,47755,49681,2023,repvila-rgph5_rgph.pdf,43,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kouniakary,Kayes,Segala,10811,5431,5380,2023,repvila-rgph5_rgph.pdf,43,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Marena Diombougou,Kayes,Segala,23282,11491,11792,2023,repvila-rgph5_rgph.pdf,43,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Marintoumania,Kayes,Segala,11725,5951,5774,2023,repvila-rgph5_rgph.pdf,44,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Segala,Kayes,Segala,34792,17061,17730,2023,repvila-rgph5_rgph.pdf,44,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tringa,Kayes,Segala,16825,7820,9005,2023,repvila-rgph5_rgph.pdf,45,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Yelimane,Kayes,Yelimane,207805,97604,110201,2023,repvila-rgph5_rgph.pdf,45,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diafounou Diongaga,Kayes,Yelimane,12658,6024,6635,2023,repvila-rgph5_rgph.pdf,45,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diafounou Tambacara,Kayes,Yelimane,28905,13311,15593,2023,repvila-rgph5_rgph.pdf,45,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fanga,Kayes,Yelimane,8486,4103,4384,2023,repvila-rgph5_rgph.pdf,46,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gory,Kayes,Yelimane,16807,7724,9082,2023,repvila-rgph5_rgph.pdf,46,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Guidime,Kayes,Yelimane,41518,20100,21419,2023,repvila-rgph5_rgph.pdf,46,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kirane Kaniaga,Kayes,Yelimane,48994,22504,26491,2023,repvila-rgph5_rgph.pdf,47,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Konsiga,Kayes,Yelimane,6061,2843,3219,2023,repvila-rgph5_rgph.pdf,48,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kremis,Kayes,Yelimane,14793,6971,7822,2023,repvila-rgph5_rgph.pdf,48,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Marekafo,Kayes,Yelimane,5976,2758,3219,2023,repvila-rgph5_rgph.pdf,48,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Soumpou,Kayes,Yelimane,5857,2818,3039,2023,repvila-rgph5_rgph.pdf,48,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Toya,Kayes,Yelimane,17748,8449,9298,2023,repvila-rgph5_rgph.pdf,49,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Banamba,Koulikoro,Banamba,267310,134800,132510,2023,repvila-rgph5_rgph.pdf,51,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Banamba,Koulikoro,Banamba,49720,25009,24711,2023,repvila-rgph5_rgph.pdf,51,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ben Kadi,Koulikoro,Banamba,12299,6316,5983,2023,repvila-rgph5_rgph.pdf,52,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Boron,Koulikoro,Banamba,52848,26593,26255,2023,repvila-rgph5_rgph.pdf,52,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Duguwolowula,Koulikoro,Banamba,57801,28981,28820,2023,repvila-rgph5_rgph.pdf,54,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kiban,Koulikoro,Banamba,15504,7883,7621,2023,repvila-rgph5_rgph.pdf,55,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Madina Sacko,Koulikoro,Banamba,34000,16896,17104,2023,repvila-rgph5_rgph.pdf,55,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sebete,Koulikoro,Banamba,5047,2655,2392,2023,repvila-rgph5_rgph.pdf,57,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Toubacoro,Koulikoro,Banamba,23312,11884,11428,2023,repvila-rgph5_rgph.pdf,57,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Toukoroba,Koulikoro,Banamba,16778,8582,8196,2023,repvila-rgph5_rgph.pdf,58,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kangaba,Koulikoro,Kangaba,192276,99940,92336,2023,repvila-rgph5_rgph.pdf,59,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Balan Bakama,Koulikoro,Kangaba,8642,4449,4193,2023,repvila-rgph5_rgph.pdf,59,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Benkadi,Koulikoro,Kangaba,32477,16909,15568,2023,repvila-rgph5_rgph.pdf,59,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kaniogo,Koulikoro,Kangaba,41293,21649,19644,2023,repvila-rgph5_rgph.pdf,59,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Karan,Koulikoro,Kangaba,11575,5830,5745,2023,repvila-rgph5_rgph.pdf,59,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Maramandougou,Koulikoro,Kangaba,19705,10207,9498,2023,repvila-rgph5_rgph.pdf,60,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Minidian,Koulikoro,Kangaba,25344,12974,12370,2023,repvila-rgph5_rgph.pdf,60,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Narena,Koulikoro,Kangaba,22436,11582,10854,2023,repvila-rgph5_rgph.pdf,60,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nouga,Koulikoro,Kangaba,30805,16340,14465,2023,repvila-rgph5_rgph.pdf,61,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kati,Koulikoro,Kati,901069,452968,448101,2023,repvila-rgph5_rgph.pdf,61,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Baguineda-Camp,Koulikoro,Kati,214145,107674,106471,2023,repvila-rgph5_rgph.pdf,61,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bougoula,Koulikoro,Kati,12258,6219,6038,2023,repvila-rgph5_rgph.pdf,62,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diago,Koulikoro,Kati,17627,9068,8559,2023,repvila-rgph5_rgph.pdf,62,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dialakoroba,Koulikoro,Kati,32572,16590,15982,2023,repvila-rgph5_rgph.pdf,63,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dio-Gare,Koulikoro,Kati,15937,8120,7817,2023,repvila-rgph5_rgph.pdf,64,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dombila,Koulikoro,Kati,20092,10297,9795,2023,repvila-rgph5_rgph.pdf,64,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Doubabougou,Koulikoro,Kati,12435,6212,6223,2023,repvila-rgph5_rgph.pdf,64,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kalifabougou,Koulikoro,Kati,16262,8241,8021,2023,repvila-rgph5_rgph.pdf,65,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kambila,Koulikoro,Kati,31426,15990,15436,2023,repvila-rgph5_rgph.pdf,65,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kati,Koulikoro,Kati,185954,90460,95494,2023,repvila-rgph5_rgph.pdf,66,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Mande,Koulikoro,Kati,97917,49642,48275,2023,repvila-rgph5_rgph.pdf,66,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Mountougoula,Koulikoro,Kati,46837,23743,23093,2023,repvila-rgph5_rgph.pdf,67,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Gouraba,Koulikoro,Kati,22532,11731,10801,2023,repvila-rgph5_rgph.pdf,68,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Safo,Koulikoro,Kati,37638,18882,18756,2023,repvila-rgph5_rgph.pdf,68,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sanankoroba,Koulikoro,Kati,92179,46464,45715,2023,repvila-rgph5_rgph.pdf,69,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tiele,Koulikoro,Kati,26671,14142,12529,2023,repvila-rgph5_rgph.pdf,70,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Yelekebougou,Koulikoro,Kati,18588,9494,9094,2023,repvila-rgph5_rgph.pdf,70,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kolokani,Koulikoro,Kolokani,353632,178260,175372,2023,repvila-rgph5_rgph.pdf,71,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Didieni,Koulikoro,Kolokani,62587,31850,30737,2023,repvila-rgph5_rgph.pdf,71,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Guihoyo,Koulikoro,Kolokani,27052,13929,13123,2023,repvila-rgph5_rgph.pdf,72,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kolokani,Koulikoro,Kolokani,76726,38277,38449,2023,repvila-rgph5_rgph.pdf,73,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Massantola,Koulikoro,Kolokani,52781,26648,26134,2023,repvila-rgph5_rgph.pdf,76,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nonkon,Koulikoro,Kolokani,24410,12402,12008,2023,repvila-rgph5_rgph.pdf,78,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nossombougou,Koulikoro,Kolokani,29268,14647,14621,2023,repvila-rgph5_rgph.pdf,78,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouolodo,Koulikoro,Kolokani,12885,6543,6342,2023,repvila-rgph5_rgph.pdf,79,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sagabala,Koulikoro,Kolokani,35627,17726,17901,2023,repvila-rgph5_rgph.pdf,80,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tioribougou,Koulikoro,Kolokani,16129,8174,7955,2023,repvila-rgph5_rgph.pdf,82,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Koulikoro,Koulikoro,Koulikoro,247312,126113,121199,2023,repvila-rgph5_rgph.pdf,82,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dinandougou,Koulikoro,Koulikoro,26964,13698,13266,2023,repvila-rgph5_rgph.pdf,82,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Doumba,Koulikoro,Koulikoro,10225,5104,5121,2023,repvila-rgph5_rgph.pdf,84,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koula,Koulikoro,Koulikoro,30063,15490,14573,2023,repvila-rgph5_rgph.pdf,84,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koulikoro,Koulikoro,Koulikoro,70209,35319,34890,2023,repvila-rgph5_rgph.pdf,85,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Meguetan,Koulikoro,Koulikoro,31887,16473,15413,2023,repvila-rgph5_rgph.pdf,86,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sirakorola,Koulikoro,Koulikoro,45103,23307,21796,2023,repvila-rgph5_rgph.pdf,87,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tienfala,Koulikoro,Koulikoro,32860,16722,16139,2023,repvila-rgph5_rgph.pdf,89,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Neguela,Koulikoro,Neguela,87858,44380,43478,2023,repvila-rgph5_rgph.pdf,89,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bossofala,Koulikoro,Neguela,24543,12454,12089,2023,repvila-rgph5_rgph.pdf,89,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Daban,Koulikoro,Neguela,21605,10812,10793,2023,repvila-rgph5_rgph.pdf,90,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diedougou,Koulikoro,Neguela,13009,6464,6544,2023,repvila-rgph5_rgph.pdf,90,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Tjiba,Koulikoro,Neguela,28701,14650,14051,2023,repvila-rgph5_rgph.pdf,91,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Nyamina,Koulikoro,Nyamina,68925,35863,33062,2023,repvila-rgph5_rgph.pdf,92,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nyamina,Koulikoro,Nyamina,53449,27793,25656,2023,repvila-rgph5_rgph.pdf,92,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tougouni,Koulikoro,Nyamina,15476,8070,7406,2023,repvila-rgph5_rgph.pdf,94,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Siby,Koulikoro,Siby,106035,53380,52655,2023,repvila-rgph5_rgph.pdf,95,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bancoumana,Koulikoro,Siby,41582,20949,20633,2023,repvila-rgph5_rgph.pdf,95,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nioumamakana,Koulikoro,Siby,9895,4967,4928,2023,repvila-rgph5_rgph.pdf,95,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Siby,Koulikoro,Siby,39034,19768,19266,2023,repvila-rgph5_rgph.pdf,95,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sobra,Koulikoro,Siby,15525,7696,7829,2023,repvila-rgph5_rgph.pdf,96,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Danderesso,Sikasso,Danderesso,67998,34308,33690,2023,repvila-rgph5_rgph.pdf,99,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Danderesso,Sikasso,Danderesso,56274,28277,27997,2023,repvila-rgph5_rgph.pdf,99,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nongo-Souala,Sikasso,Danderesso,11724,6031,5693,2023,repvila-rgph5_rgph.pdf,100,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kadiolo,Sikasso,Kadiolo,300415,150307,150108,2023,repvila-rgph5_rgph.pdf,100,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diou,Sikasso,Kadiolo,4954,2481,2473,2023,repvila-rgph5_rgph.pdf,100,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dioumatene,Sikasso,Kadiolo,11202,5516,5686,2023,repvila-rgph5_rgph.pdf,100,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fourou,Sikasso,Kadiolo,87037,44230,42806,2023,repvila-rgph5_rgph.pdf,101,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kadiolo,Sikasso,Kadiolo,93162,45681,47481,2023,repvila-rgph5_rgph.pdf,101,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Misseni,Sikasso,Kadiolo,45123,23073,22049,2023,repvila-rgph5_rgph.pdf,102,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zegoua,Sikasso,Kadiolo,58939,29326,29613,2023,repvila-rgph5_rgph.pdf,103,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kignan,Sikasso,Kignan,123053,59958,63095,2023,repvila-rgph5_rgph.pdf,103,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dialakoro,Sikasso,Kignan,6511,3054,3457,2023,repvila-rgph5_rgph.pdf,103,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dogoni,Sikasso,Kignan,16037,7862,8176,2023,repvila-rgph5_rgph.pdf,104,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Doumanaba,Sikasso,Kignan,16516,7788,8728,2023,repvila-rgph5_rgph.pdf,104,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kabarasso,Sikasso,Kignan,10738,5199,5540,2023,repvila-rgph5_rgph.pdf,105,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kignan,Sikasso,Kignan,31891,15753,16138,2023,repvila-rgph5_rgph.pdf,105,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koumankou,Sikasso,Kignan,6439,3243,3197,2023,repvila-rgph5_rgph.pdf,106,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kourouma,Sikasso,Kignan,14728,7175,7553,2023,repvila-rgph5_rgph.pdf,106,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sanzana,Sikasso,Kignan,11243,5394,5848,2023,repvila-rgph5_rgph.pdf,106,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tella,Sikasso,Kignan,8949,4491,4459,2023,repvila-rgph5_rgph.pdf,107,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Klela,Sikasso,Klela,83916,41259,42657,2023,repvila-rgph5_rgph.pdf,107,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fama,Sikasso,Klela,16069,7853,8216,2023,repvila-rgph5_rgph.pdf,107,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gongasso,Sikasso,Klela,12009,5750,6259,2023,repvila-rgph5_rgph.pdf,107,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Klela,Sikasso,Klela,33470,16409,17061,2023,repvila-rgph5_rgph.pdf,108,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kouoro,Sikasso,Klela,22368,11246,11121,2023,repvila-rgph5_rgph.pdf,108,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Lobougoula,Sikasso,Lobougoula,60038,28969,31069,2023,repvila-rgph5_rgph.pdf,109,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kolokoba,Sikasso,Lobougoula,9941,4719,5222,2023,repvila-rgph5_rgph.pdf,109,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Lobougoula,Sikasso,Lobougoula,50097,24250,25847,2023,repvila-rgph5_rgph.pdf,109,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Loulouni,Sikasso,Loulouni,81476,39379,42097,2023,repvila-rgph5_rgph.pdf,110,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kai,Sikasso,Loulouni,11864,5625,6239,2023,repvila-rgph5_rgph.pdf,110,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Loulouni,Sikasso,Loulouni,58253,28271,29982,2023,repvila-rgph5_rgph.pdf,111,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nimbougou,Sikasso,Loulouni,11359,5483,5877,2023,repvila-rgph5_rgph.pdf,112,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Niena,Sikasso,Niena,167962,85171,82791,2023,repvila-rgph5_rgph.pdf,112,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Benkadi,Sikasso,Niena,7190,3721,3469,2023,repvila-rgph5_rgph.pdf,112,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Blendio,Sikasso,Niena,15792,7870,7922,2023,repvila-rgph5_rgph.pdf,112,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dembela,Sikasso,Niena,13256,6935,6321,2023,repvila-rgph5_rgph.pdf,113,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Finkolo Ganadougou,Sikasso,Niena,29289,14766,14523,2023,repvila-rgph5_rgph.pdf,113,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Miniko,Sikasso,Niena,6468,3322,3146,2023,repvila-rgph5_rgph.pdf,114,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Miria,Sikasso,Niena,11194,5308,5886,2023,repvila-rgph5_rgph.pdf,114,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niena,Sikasso,Niena,54547,27856,26691,2023,repvila-rgph5_rgph.pdf,115,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Tjikouna,Sikasso,Niena,8425,4373,4052,2023,repvila-rgph5_rgph.pdf,116,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tiankadi,Sikasso,Niena,4401,2034,2367,2023,repvila-rgph5_rgph.pdf,116,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Wateni,Sikasso,Niena,7267,3744,3523,2023,repvila-rgph5_rgph.pdf,117,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zaniena,Sikasso,Niena,10134,5244,4890,2023,repvila-rgph5_rgph.pdf,117,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sikasso,Sikasso,Sikasso,627389,310032,317358,2023,repvila-rgph5_rgph.pdf,117,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dalle,Sikasso,Sikasso,12190,5942,6248,2023,repvila-rgph5_rgph.pdf,118,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diomatene,Sikasso,Sikasso,5851,2667,3184,2023,repvila-rgph5_rgph.pdf,118,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Farakala,Sikasso,Sikasso,11505,5633,5871,2023,repvila-rgph5_rgph.pdf,118,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Finkolo,Sikasso,Sikasso,22676,11146,11530,2023,repvila-rgph5_rgph.pdf,119,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kaboila,Sikasso,Sikasso,27529,13245,14284,2023,repvila-rgph5_rgph.pdf,119,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kafouziela,Sikasso,Sikasso,9123,4403,4720,2023,repvila-rgph5_rgph.pdf,120,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kapala,Sikasso,Sikasso,14717,7350,7367,2023,repvila-rgph5_rgph.pdf,120,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kapolondougou,Sikasso,Sikasso,23698,11694,12003,2023,repvila-rgph5_rgph.pdf,120,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kofan,Sikasso,Sikasso,12909,5990,6919,2023,repvila-rgph5_rgph.pdf,121,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Missirikoro,Sikasso,Sikasso,6154,2952,3202,2023,repvila-rgph5_rgph.pdf,122,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Natien,Sikasso,Sikasso,8366,4291,4075,2023,repvila-rgph5_rgph.pdf,122,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Pimperna,Sikasso,Sikasso,14006,6659,7347,2023,repvila-rgph5_rgph.pdf,122,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sikasso,Sikasso,Sikasso,434717,215969,218748,2023,repvila-rgph5_rgph.pdf,123,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sokourani Missirikoro,Sikasso,Sikasso,3829,2022,1807,2023,repvila-rgph5_rgph.pdf,124,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zanferebougou,Sikasso,Sikasso,8369,4253,4117,2023,repvila-rgph5_rgph.pdf,125,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zangaradougou,Sikasso,Sikasso,11749,5815,5934,2023,repvila-rgph5_rgph.pdf,125,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Baroueli,Ségou,Baroueli,305127,155470,149657,2023,repvila-rgph5_rgph.pdf,127,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Baroueli,Ségou,Baroueli,67258,34807,32452,2023,repvila-rgph5_rgph.pdf,127,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Boidie,Ségou,Baroueli,27233,13925,13309,2023,repvila-rgph5_rgph.pdf,128,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dougoufe,Ségou,Baroueli,12817,6394,6423,2023,repvila-rgph5_rgph.pdf,129,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gouendo,Ségou,Baroueli,19774,9860,9914,2023,repvila-rgph5_rgph.pdf,130,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kalake,Ségou,Baroueli,25684,13046,12638,2023,repvila-rgph5_rgph.pdf,130,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Konobougou,Ségou,Baroueli,54885,28140,26745,2023,repvila-rgph5_rgph.pdf,131,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Gassola,Ségou,Baroueli,8233,4150,4083,2023,repvila-rgph5_rgph.pdf,133,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sanando,Ségou,Baroueli,51523,26089,25434,2023,repvila-rgph5_rgph.pdf,133,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Somo,Ségou,Baroueli,9981,4972,5009,2023,repvila-rgph5_rgph.pdf,134,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tamani,Ségou,Baroueli,19385,9813,9573,2023,repvila-rgph5_rgph.pdf,135,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tesserela,Ségou,Baroueli,8353,4275,4077,2023,repvila-rgph5_rgph.pdf,135,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Bla,Ségou,Bla,284376,141192,143184,2023,repvila-rgph5_rgph.pdf,136,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Beguene,Ségou,Bla,15476,7621,7855,2023,repvila-rgph5_rgph.pdf,136,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bla,Ségou,Bla,65219,32440,32780,2023,repvila-rgph5_rgph.pdf,136,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diena,Ségou,Bla,13522,6782,6740,2023,repvila-rgph5_rgph.pdf,137,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dougouolo,Ségou,Bla,11737,5772,5965,2023,repvila-rgph5_rgph.pdf,137,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Falo,Ségou,Bla,60286,30118,30168,2023,repvila-rgph5_rgph.pdf,137,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kemeni,Ségou,Bla,18293,8838,9455,2023,repvila-rgph5_rgph.pdf,138,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niala,Ségou,Bla,15848,7862,7986,2023,repvila-rgph5_rgph.pdf,139,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Samabogo,Ségou,Bla,12475,6167,6308,2023,repvila-rgph5_rgph.pdf,139,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Somasso,Ségou,Bla,12611,6300,6311,2023,repvila-rgph5_rgph.pdf,139,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tiemena,Ségou,Bla,16641,8239,8401,2023,repvila-rgph5_rgph.pdf,139,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Touna,Ségou,Bla,42267,21052,21215,2023,repvila-rgph5_rgph.pdf,140,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Dioro,Ségou,Dioro,123847,62694,61153,2023,repvila-rgph5_rgph.pdf,141,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diedougou,Ségou,Dioro,27574,13899,13675,2023,repvila-rgph5_rgph.pdf,141,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dioro,Ségou,Dioro,53355,26512,26843,2023,repvila-rgph5_rgph.pdf,141,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Farakou Massa,Ségou,Dioro,19074,9662,9411,2023,repvila-rgph5_rgph.pdf,143,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kamiandougou,Ségou,Dioro,23844,12620,11225,2023,repvila-rgph5_rgph.pdf,143,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Farako,Ségou,Farako,92362,47017,45346,2023,repvila-rgph5_rgph.pdf,144,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Baguindadougou,Ségou,Farako,14148,7189,6959,2023,repvila-rgph5_rgph.pdf,144,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bellen,Ségou,Farako,6091,3034,3057,2023,repvila-rgph5_rgph.pdf,144,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diganidougou,Ségou,Farako,15084,7973,7111,2023,repvila-rgph5_rgph.pdf,145,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Farako,Ségou,Farako,12258,6251,6008,2023,repvila-rgph5_rgph.pdf,146,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Koumandougou,Ségou,Farako,15405,7770,7634,2023,repvila-rgph5_rgph.pdf,146,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sama Foulala,Ségou,Farako,7240,3631,3609,2023,repvila-rgph5_rgph.pdf,147,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Souba,Ségou,Farako,22136,11169,10968,2023,repvila-rgph5_rgph.pdf,147,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Macina,Ségou,Macina,250815,124610,126205,2023,repvila-rgph5_rgph.pdf,148,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Boky Were,Ségou,Macina,20763,10373,10390,2023,repvila-rgph5_rgph.pdf,148,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kokry Centre,Ségou,Macina,21494,10584,10909,2023,repvila-rgph5_rgph.pdf,149,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kolongo,Ségou,Macina,49179,24082,25097,2023,repvila-rgph5_rgph.pdf,149,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Macina,Ségou,Macina,52695,26003,26691,2023,repvila-rgph5_rgph.pdf,151,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Matomo,Ségou,Macina,18581,9249,9332,2023,repvila-rgph5_rgph.pdf,152,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Monimpebougou,Ségou,Macina,57772,29094,28678,2023,repvila-rgph5_rgph.pdf,152,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sana,Ségou,Macina,30331,15225,15106,2023,repvila-rgph5_rgph.pdf,153,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Markala,Ségou,Markala,176624,88645,87979,2023,repvila-rgph5_rgph.pdf,154,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Boussin,Ségou,Markala,14413,7251,7163,2023,repvila-rgph5_rgph.pdf,154,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dougabougou,Ségou,Markala,36409,18373,18036,2023,repvila-rgph5_rgph.pdf,155,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Markala,Ségou,Markala,59810,29690,30120,2023,repvila-rgph5_rgph.pdf,155,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sansanding,Ségou,Markala,29971,15626,14344,2023,repvila-rgph5_rgph.pdf,156,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sibila,Ségou,Markala,21225,10400,10825,2023,repvila-rgph5_rgph.pdf,157,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Togou,Ségou,Markala,14795,7305,7490,2023,repvila-rgph5_rgph.pdf,158,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Nampala,Ségou,Nampala,76447,39665,36782,2023,repvila-rgph5_rgph.pdf,158,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Beity Bimiya,Ségou,Nampala,4938,2408,2530,2023,repvila-rgph5_rgph.pdf,158,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diguicire,Ségou,Nampala,17600,9677,7923,2023,repvila-rgph5_rgph.pdf,159,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kareri,Ségou,Nampala,33148,17303,15845,2023,repvila-rgph5_rgph.pdf,159,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nampalari,Ségou,Nampala,20761,10277,10485,2023,repvila-rgph5_rgph.pdf,160,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Niono,Ségou,Niono,354368,174957,179411,2023,repvila-rgph5_rgph.pdf,161,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kala Siguida,Ségou,Niono,29827,14758,15070,2023,repvila-rgph5_rgph.pdf,161,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Mariko,Ségou,Niono,25708,12810,12898,2023,repvila-rgph5_rgph.pdf,162,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niono,Ségou,Niono,109565,53854,55710,2023,repvila-rgph5_rgph.pdf,163,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Pogo,Ségou,Niono,33597,16751,16846,2023,repvila-rgph5_rgph.pdf,164,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Siribala,Ségou,Niono,57075,28465,28611,2023,repvila-rgph5_rgph.pdf,164,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sirifila Boundy,Ségou,Niono,42750,20798,21952,2023,repvila-rgph5_rgph.pdf,165,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Toridagako,Ségou,Niono,33194,16463,16731,2023,repvila-rgph5_rgph.pdf,166,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Yeredon Saniona,Ségou,Niono,22651,11059,11593,2023,repvila-rgph5_rgph.pdf,167,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sarro,Ségou,Sarro,76369,38480,37889,2023,repvila-rgph5_rgph.pdf,167,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Folomana,Ségou,Sarro,11477,5720,5758,2023,repvila-rgph5_rgph.pdf,167,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Saloba,Ségou,Sarro,43322,21828,21494,2023,repvila-rgph5_rgph.pdf,168,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Souleye,Ségou,Sarro,12981,6544,6437,2023,repvila-rgph5_rgph.pdf,169,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tongue,Ségou,Sarro,8589,4389,4200,2023,repvila-rgph5_rgph.pdf,170,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Ségou,Ségou,Ségou,555029,279628,275401,2023,repvila-rgph5_rgph.pdf,170,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Cinzana,Ségou,Ségou,51730,26182,25548,2023,repvila-rgph5_rgph.pdf,170,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diouna,Ségou,Ségou,13989,6935,7054,2023,repvila-rgph5_rgph.pdf,173,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fatinè,Ségou,Ségou,38282,19222,19061,2023,repvila-rgph5_rgph.pdf,173,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Katiena,Ségou,Ségou,45577,23529,22048,2023,repvila-rgph5_rgph.pdf,175,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Konodimini,Ségou,Ségou,19167,9625,9542,2023,repvila-rgph5_rgph.pdf,176,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Massala,Ségou,Ségou,7632,3890,3743,2023,repvila-rgph5_rgph.pdf,177,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Gara,Ségou,Ségou,11636,5993,5643,2023,repvila-rgph5_rgph.pdf,177,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Pelengana,Ségou,Ségou,85922,42466,43456,2023,repvila-rgph5_rgph.pdf,177,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sakoiba,Ségou,Ségou,29115,15081,14034,2023,repvila-rgph5_rgph.pdf,178,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Samine,Ségou,Ségou,18447,9261,9186,2023,repvila-rgph5_rgph.pdf,179,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sebougou,Ségou,Ségou,34831,17286,17546,2023,repvila-rgph5_rgph.pdf,180,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ségou,Ségou,Ségou,194273,97933,96340,2023,repvila-rgph5_rgph.pdf,180,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Soignebougou,Ségou,Ségou,4427,2226,2201,2023,repvila-rgph5_rgph.pdf,181,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sokolo,Ségou,Sokolo,126448,61981,64468,2023,repvila-rgph5_rgph.pdf,181,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diabaly,Ségou,Sokolo,44854,22154,22700,2023,repvila-rgph5_rgph.pdf,181,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dogofry,Ségou,Sokolo,44803,21684,23119,2023,repvila-rgph5_rgph.pdf,183,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sokolo,Ségou,Sokolo,36791,18142,18649,2023,repvila-rgph5_rgph.pdf,183,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Djenne,Mopti,Djenne,208176,103972,104204,2023,repvila-rgph5_rgph.pdf,186,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dandougou Fakala,Mopti,Djenne,13187,6564,6623,2023,repvila-rgph5_rgph.pdf,186,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Derary,Mopti,Djenne,7711,3678,4033,2023,repvila-rgph5_rgph.pdf,186,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Djenne,Mopti,Djenne,38800,19595,19205,2023,repvila-rgph5_rgph.pdf,186,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Femaye,Mopti,Djenne,17118,8561,8557,2023,repvila-rgph5_rgph.pdf,187,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kewa,Mopti,Djenne,22282,11154,11128,2023,repvila-rgph5_rgph.pdf,188,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Madiama,Mopti,Djenne,14797,7308,7489,2023,repvila-rgph5_rgph.pdf,188,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nema-Badenyakafo,Mopti,Djenne,56897,28375,28522,2023,repvila-rgph5_rgph.pdf,189,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niansanarie,Mopti,Djenne,6988,3455,3532,2023,repvila-rgph5_rgph.pdf,190,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouro Ali,Mopti,Djenne,12371,6002,6369,2023,repvila-rgph5_rgph.pdf,190,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Pondori,Mopti,Djenne,10616,5571,5045,2023,repvila-rgph5_rgph.pdf,190,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Togue Mourari,Mopti,Djenne,7410,3709,3700,2023,repvila-rgph5_rgph.pdf,190,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Konna,Mopti,Konna,64434,33752,30682,2023,repvila-rgph5_rgph.pdf,191,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Borondougou,Mopti,Konna,20114,10138,9976,2023,repvila-rgph5_rgph.pdf,191,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Konna,Mopti,Konna,34563,18348,16215,2023,repvila-rgph5_rgph.pdf,191,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kontza,Mopti,Konna,9756,5266,4490,2023,repvila-rgph5_rgph.pdf,192,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Korientze,Mopti,Korientze,39422,19962,19460,2023,repvila-rgph5_rgph.pdf,192,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Doko,Mopti,Korientze,3728,1929,1799,2023,repvila-rgph5_rgph.pdf,192,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gouloumbou,Mopti,Korientze,6099,3000,3100,2023,repvila-rgph5_rgph.pdf,193,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Korombana,Mopti,Korientze,25973,13162,12811,2023,repvila-rgph5_rgph.pdf,193,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Gorodia,Mopti,Korientze,3622,1871,1751,2023,repvila-rgph5_rgph.pdf,194,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Mopti,Mopti,Mopti,407795,206516,201279,2023,repvila-rgph5_rgph.pdf,194,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dialloube,Mopti,Mopti,32823,16698,16124,2023,repvila-rgph5_rgph.pdf,194,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bassirou,Mopti,Mopti,8646,4395,4251,2023,repvila-rgph5_rgph.pdf,195,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fatoma,Mopti,Mopti,17056,8871,8185,2023,repvila-rgph5_rgph.pdf,195,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koubaye,Mopti,Mopti,4988,2537,2450,2023,repvila-rgph5_rgph.pdf,196,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kounari,Mopti,Mopti,16036,8190,7846,2023,repvila-rgph5_rgph.pdf,196,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Mopti,Mopti,Mopti,193880,97596,96284,2023,repvila-rgph5_rgph.pdf,197,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouro Modi,Mopti,Mopti,3435,1747,1687,2023,repvila-rgph5_rgph.pdf,198,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouroube Doude,Mopti,Mopti,19766,10056,9710,2023,repvila-rgph5_rgph.pdf,198,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sasalbe,Mopti,Mopti,4865,2475,2390,2023,repvila-rgph5_rgph.pdf,198,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sio,Mopti,Mopti,29068,14605,14463,2023,repvila-rgph5_rgph.pdf,199,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Socoura,Mopti,Mopti,57542,29327,28215,2023,repvila-rgph5_rgph.pdf,199,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Soye,Mopti,Mopti,19692,10018,9674,2023,repvila-rgph5_rgph.pdf,200,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sofara,Mopti,Sofara,36722,18635,18087,2023,repvila-rgph5_rgph.pdf,201,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bonguel,Mopti,Sofara,895,454,441,2023,repvila-rgph5_rgph.pdf,201,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fakala,Mopti,Sofara,35827,18181,17646,2023,repvila-rgph5_rgph.pdf,201,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Tenenkou,Mopti,Tenenkou,122980,64473,58507,2023,repvila-rgph5_rgph.pdf,203,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diafarabe,Mopti,Tenenkou,15924,8305,7619,2023,repvila-rgph5_rgph.pdf,203,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diaka,Mopti,Tenenkou,22087,11503,10584,2023,repvila-rgph5_rgph.pdf,203,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diondiori,Mopti,Tenenkou,22545,12104,10441,2023,repvila-rgph5_rgph.pdf,204,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouro Ardo,Mopti,Tenenkou,8948,5122,3826,2023,repvila-rgph5_rgph.pdf,205,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouro Guire,Mopti,Tenenkou,9578,4995,4583,2023,repvila-rgph5_rgph.pdf,206,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sougoulbe,Mopti,Tenenkou,12104,6116,5988,2023,repvila-rgph5_rgph.pdf,207,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tenenkou,Mopti,Tenenkou,15645,7807,7838,2023,repvila-rgph5_rgph.pdf,207,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Togoro Kotia,Mopti,Tenenkou,16150,8521,7629,2023,repvila-rgph5_rgph.pdf,207,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Toguere-Coumbe,Mopti,Toguere-Coumbe,31346,16539,14807,2023,repvila-rgph5_rgph.pdf,208,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Doungoura,Mopti,Toguere-Coumbe,6506,3433,3073,2023,repvila-rgph5_rgph.pdf,208,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouronguia,Mopti,Toguere-Coumbe,5756,3037,2719,2023,repvila-rgph5_rgph.pdf,208,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Toguere-Coumbe,Mopti,Toguere-Coumbe,19084,10069,9014,2023,repvila-rgph5_rgph.pdf,209,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Youwarou,Mopti,Youwarou,176651,97334,79317,2023,repvila-rgph5_rgph.pdf,209,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bimbere Tama,Mopti,Youwarou,11890,7150,4740,2023,repvila-rgph5_rgph.pdf,209,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Deboye,Mopti,Youwarou,36708,20469,16239,2023,repvila-rgph5_rgph.pdf,210,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dirma,Mopti,Youwarou,16354,8555,7800,2023,repvila-rgph5_rgph.pdf,210,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dongo,Mopti,Youwarou,14618,8133,6484,2023,repvila-rgph5_rgph.pdf,211,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Farimake,Mopti,Youwarou,19767,11382,8385,2023,repvila-rgph5_rgph.pdf,212,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Dodjiga,Mopti,Youwarou,33447,18134,15313,2023,repvila-rgph5_rgph.pdf,213,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Youwarou,Mopti,Youwarou,43866,23510,20356,2023,repvila-rgph5_rgph.pdf,215,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Bambara Maoude,Tombouctou,Bambara Maoude,97370,54112,43257,2023,repvila-rgph5_rgph.pdf,218,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bambara Maoude,Tombouctou,Bambara Maoude,43487,24746,18742,2023,repvila-rgph5_rgph.pdf,218,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Haribomo,Tombouctou,Bambara Maoude,32898,18421,14477,2023,repvila-rgph5_rgph.pdf,219,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Inadiatafane,Tombouctou,Bambara Maoude,20984,10946,10039,2023,repvila-rgph5_rgph.pdf,220,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Ber,Tombouctou,Ber,39162,21522,17641,2023,repvila-rgph5_rgph.pdf,221,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ber,Tombouctou,Ber,34062,18719,15343,2023,repvila-rgph5_rgph.pdf,221,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zarho,Tombouctou,Ber,5101,2803,2298,2023,repvila-rgph5_rgph.pdf,225,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Bintagoungou,Tombouctou,Bintagoungou,28932,14976,13956,2023,repvila-rgph5_rgph.pdf,225,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Adarmalane,Tombouctou,Bintagoungou,2562,1336,1226,2023,repvila-rgph5_rgph.pdf,225,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bintagoungou,Tombouctou,Bintagoungou,12595,6460,6135,2023,repvila-rgph5_rgph.pdf,226,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Issa Bery,Tombouctou,Bintagoungou,7241,3771,3470,2023,repvila-rgph5_rgph.pdf,226,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,M'Bouna,Tombouctou,Bintagoungou,6533,3409,3125,2023,repvila-rgph5_rgph.pdf,227,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Dire,Tombouctou,Dire,199351,101098,98254,2023,repvila-rgph5_rgph.pdf,227,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Arham,Tombouctou,Dire,4736,2453,2283,2023,repvila-rgph5_rgph.pdf,227,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Binga,Tombouctou,Dire,6822,3428,3393,2023,repvila-rgph5_rgph.pdf,227,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bourem Sidi Amar,Tombouctou,Dire,11839,5893,5947,2023,repvila-rgph5_rgph.pdf,227,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dangha,Tombouctou,Dire,16538,8610,7928,2023,repvila-rgph5_rgph.pdf,228,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dire,Tombouctou,Dire,36553,18782,17771,2023,repvila-rgph5_rgph.pdf,228,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Garbakoira,Tombouctou,Dire,12796,6548,6248,2023,repvila-rgph5_rgph.pdf,229,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Haibongo,Tombouctou,Dire,28274,14209,14065,2023,repvila-rgph5_rgph.pdf,229,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kirchamba,Tombouctou,Dire,8522,4283,4239,2023,repvila-rgph5_rgph.pdf,230,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kondi,Tombouctou,Dire,3738,1942,1796,2023,repvila-rgph5_rgph.pdf,230,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sareyamou,Tombouctou,Dire,42661,21439,21221,2023,repvila-rgph5_rgph.pdf,231,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tienkour,Tombouctou,Dire,11789,5929,5860,2023,repvila-rgph5_rgph.pdf,231,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tindirma,Tombouctou,Dire,8745,4318,4427,2023,repvila-rgph5_rgph.pdf,231,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tinguereguif Gari,Tombouctou,Dire,6339,3264,3075,2023,repvila-rgph5_rgph.pdf,232,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Gargando,Tombouctou,Gargando,37266,19903,17364,2023,repvila-rgph5_rgph.pdf,232,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Alzounoub,Tombouctou,Gargando,9199,5153,4047,2023,repvila-rgph5_rgph.pdf,232,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gargando,Tombouctou,Gargando,12041,6292,5748,2023,repvila-rgph5_rgph.pdf,233,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Raz-El-Ma,Tombouctou,Gargando,5496,2934,2561,2023,repvila-rgph5_rgph.pdf,234,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tilemsi,Tombouctou,Gargando,10531,5523,5007,2023,repvila-rgph5_rgph.pdf,234,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Gossi,Tombouctou,Gossi,65850,32179,33670,2023,repvila-rgph5_rgph.pdf,235,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gossi,Tombouctou,Gossi,50116,24130,25986,2023,repvila-rgph5_rgph.pdf,235,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouinerden,Tombouctou,Gossi,15734,8049,7685,2023,repvila-rgph5_rgph.pdf,237,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Goundam,Tombouctou,Goundam,87043,44907,42136,2023,repvila-rgph5_rgph.pdf,238,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Douekire,Tombouctou,Goundam,25243,12975,12269,2023,repvila-rgph5_rgph.pdf,238,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Doukouria,Tombouctou,Goundam,7095,3817,3278,2023,repvila-rgph5_rgph.pdf,240,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Essakane,Tombouctou,Goundam,17307,9048,8259,2023,repvila-rgph5_rgph.pdf,241,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Goundam,Tombouctou,Goundam,25084,12630,12454,2023,repvila-rgph5_rgph.pdf,242,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kaneye,Tombouctou,Goundam,4057,2009,2049,2023,repvila-rgph5_rgph.pdf,242,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tele,Tombouctou,Goundam,6148,3382,2766,2023,repvila-rgph5_rgph.pdf,242,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tin Aicha,Tombouctou,Goundam,2109,1048,1061,2023,repvila-rgph5_rgph.pdf,243,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Gourma-Rharous,Tombouctou,Gourma-Rharous,82124,42784,39340,2023,repvila-rgph5_rgph.pdf,243,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Banikane,Tombouctou,Gourma-Rharous,21938,11545,10393,2023,repvila-rgph5_rgph.pdf,243,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Hanzakoma,Tombouctou,Gourma-Rharous,11467,5987,5480,2023,repvila-rgph5_rgph.pdf,244,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Rharous,Tombouctou,Gourma-Rharous,26331,13225,13106,2023,repvila-rgph5_rgph.pdf,246,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Serere,Tombouctou,Gourma-Rharous,22389,12028,10361,2023,repvila-rgph5_rgph.pdf,248,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Lere,Tombouctou,Lere,25191,13209,11982,2023,repvila-rgph5_rgph.pdf,249,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dianke,Tombouctou,Lere,8375,4559,3816,2023,repvila-rgph5_rgph.pdf,249,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Lere,Tombouctou,Lere,16816,8650,8166,2023,repvila-rgph5_rgph.pdf,249,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Niafunke,Tombouctou,Niafunke,62525,34070,28456,2023,repvila-rgph5_rgph.pdf,251,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Soboundou,Tombouctou,Niafunke,47938,26073,21864,2023,repvila-rgph5_rgph.pdf,251,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Soumpi,Tombouctou,Niafunke,14588,7996,6592,2023,repvila-rgph5_rgph.pdf,253,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sarafere,Tombouctou,Sarafere,111668,56119,55549,2023,repvila-rgph5_rgph.pdf,254,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Banikane Narhawa,Tombouctou,Sarafere,20955,10531,10424,2023,repvila-rgph5_rgph.pdf,254,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fittouga,Tombouctou,Sarafere,39055,19627,19428,2023,repvila-rgph5_rgph.pdf,256,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koumaira,Tombouctou,Sarafere,20204,10154,10050,2023,repvila-rgph5_rgph.pdf,258,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Gorkou,Tombouctou,Sarafere,31455,15808,15647,2023,repvila-rgph5_rgph.pdf,259,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Tombouctou,Tombouctou,Tombouctou,147901,75865,72036,2023,repvila-rgph5_rgph.pdf,261,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Alafia,Tombouctou,Tombouctou,25443,13054,12389,2023,repvila-rgph5_rgph.pdf,261,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bourem-Inaly,Tombouctou,Tombouctou,18981,9430,9551,2023,repvila-rgph5_rgph.pdf,262,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Lafia,Tombouctou,Tombouctou,18656,9866,8790,2023,repvila-rgph5_rgph.pdf,263,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tombouctou,Tombouctou,Tombouctou,84821,43516,41305,2023,repvila-rgph5_rgph.pdf,264,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Tonka,Tombouctou,Tonka,63534,31930,31605,2023,repvila-rgph5_rgph.pdf,264,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Mekoreye,Tombouctou,Tonka,13295,6682,6614,2023,repvila-rgph5_rgph.pdf,264,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tonka,Tombouctou,Tonka,50239,25248,24991,2023,repvila-rgph5_rgph.pdf,264,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Almoustrat,Gao,Almoustrat,42155,22882,19273,2023,repvila-rgph5_rgph.pdf,267,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Agharous,Gao,Almoustrat,3338,1822,1516,2023,repvila-rgph5_rgph.pdf,267,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Almoustrat,Gao,Almoustrat,14712,7949,6762,2023,repvila-rgph5_rgph.pdf,267,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,M'Beikit Ljoul,Gao,Almoustrat,4100,2221,1878,2023,repvila-rgph5_rgph.pdf,268,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tarkint,Gao,Almoustrat,20006,10890,9116,2023,repvila-rgph5_rgph.pdf,268,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Ansongo,Gao,Ansongo,136489,69969,66520,2023,repvila-rgph5_rgph.pdf,269,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ansongo,Gao,Ansongo,46800,23710,23089,2023,repvila-rgph5_rgph.pdf,269,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bara,Gao,Ansongo,22648,11404,11244,2023,repvila-rgph5_rgph.pdf,270,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bourra,Gao,Ansongo,35544,18195,17349,2023,repvila-rgph5_rgph.pdf,270,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tin-Hamma,Gao,Ansongo,31497,16660,14838,2023,repvila-rgph5_rgph.pdf,271,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Bamba,Gao,Bamba,64407,32293,32114,2023,repvila-rgph5_rgph.pdf,271,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bamba,Gao,Bamba,31113,15675,15439,2023,repvila-rgph5_rgph.pdf,271,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Temera,Gao,Bamba,33294,16618,16676,2023,repvila-rgph5_rgph.pdf,272,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Bourem,Gao,Bourem,62050,30435,31615,2023,repvila-rgph5_rgph.pdf,273,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bourem,Gao,Bourem,36533,18018,18515,2023,repvila-rgph5_rgph.pdf,273,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Taboye,Gao,Bourem,25517,12417,13100,2023,repvila-rgph5_rgph.pdf,274,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Djebock,Gao,Djebock,53178,28213,24964,2023,repvila-rgph5_rgph.pdf,275,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Anchawadji,Gao,Djebock,37272,19845,17427,2023,repvila-rgph5_rgph.pdf,275,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Djebock,Gao,Djebock,5891,3348,2543,2023,repvila-rgph5_rgph.pdf,277,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tacharane,Gao,Djebock,10014,5020,4994,2023,repvila-rgph5_rgph.pdf,277,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Ersane,Gao,Ersane,1339,733,606,2023,repvila-rgph5_rgph.pdf,277,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ersane,Gao,Ersane,940,509,431,2023,repvila-rgph5_rgph.pdf,277,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ghnou,Gao,Ersane,399,224,175,2023,repvila-rgph5_rgph.pdf,277,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Gabero,Gao,Gabero,27437,13529,13907,2023,repvila-rgph5_rgph.pdf,277,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gabero,Gao,Gabero,17631,8704,8927,2023,repvila-rgph5_rgph.pdf,277,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zinda,Gao,Gabero,9806,4826,4980,2023,repvila-rgph5_rgph.pdf,277,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Gao,Gao,Gao,193424,98403,95021,2023,repvila-rgph5_rgph.pdf,278,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gao,Gao,Gao,141929,72501,69428,2023,repvila-rgph5_rgph.pdf,278,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gounzoureye,Gao,Gao,51495,25902,25593,2023,repvila-rgph5_rgph.pdf,278,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kassambere,Gao,Kassambere,2990,1626,1365,2023,repvila-rgph5_rgph.pdf,278,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Iniyiss,Gao,Kassambere,741,396,345,2023,repvila-rgph5_rgph.pdf,278,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kassambere,Gao,Kassambere,1008,547,461,2023,repvila-rgph5_rgph.pdf,279,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tahbanat,Gao,Kassambere,649,341,307,2023,repvila-rgph5_rgph.pdf,279,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tougoumbar,Gao,Kassambere,593,342,252,2023,repvila-rgph5_rgph.pdf,279,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,N'Tillit,Gao,N'Tillit,61141,32852,28289,2023,repvila-rgph5_rgph.pdf,279,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Tillit,Gao,N'Tillit,56942,30575,26367,2023,repvila-rgph5_rgph.pdf,279,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tihigrine,Gao,N'Tillit,4199,2277,1922,2023,repvila-rgph5_rgph.pdf,280,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Ouattagouna,Gao,Ouattagouna,57473,29421,28053,2023,repvila-rgph5_rgph.pdf,280,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fafa,Gao,Ouattagouna,16925,8664,8261,2023,repvila-rgph5_rgph.pdf,280,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Labbezanga,Gao,Ouattagouna,23992,12281,11710,2023,repvila-rgph5_rgph.pdf,280,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouattagouna,Gao,Ouattagouna,16557,8475,8081,2023,repvila-rgph5_rgph.pdf,280,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Soni Aliber,Gao,Soni Aliber,58727,29928,28799,2023,repvila-rgph5_rgph.pdf,281,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Magnadaoué,Gao,Soni Aliber,17918,9129,8789,2023,repvila-rgph5_rgph.pdf,281,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Soni Aliber,Gao,Soni Aliber,40809,20799,20010,2023,repvila-rgph5_rgph.pdf,281,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Tabankort,Gao,Tabankort,3640,1952,1688,2023,repvila-rgph5_rgph.pdf,281,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Aslar,Gao,Tabankort,698,379,319,2023,repvila-rgph5_rgph.pdf,281,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Krefinatt,Gao,Tabankort,853,463,390,2023,repvila-rgph5_rgph.pdf,281,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tabankort,Gao,Tabankort,1259,683,576,2023,repvila-rgph5_rgph.pdf,281,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tameglelte,Gao,Tabankort,830,428,403,2023,repvila-rgph5_rgph.pdf,281,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Talataye,Gao,Talataye,17004,8704,8299,2023,repvila-rgph5_rgph.pdf,281,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Indelimane,Gao,Talataye,2717,1391,1326,2023,repvila-rgph5_rgph.pdf,282,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Talataye,Gao,Talataye,14287,7313,6973,2023,repvila-rgph5_rgph.pdf,282,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Tessit,Gao,Tessit,20252,10266,9985,2023,repvila-rgph5_rgph.pdf,282,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Aroun,Gao,Tessit,5595,2839,2755,2023,repvila-rgph5_rgph.pdf,282,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Famboulgou,Gao,Tessit,1444,730,714,2023,repvila-rgph5_rgph.pdf,283,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Keygouroutane,Gao,Tessit,1203,608,595,2023,repvila-rgph5_rgph.pdf,283,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tessit,Gao,Tessit,12010,6089,5921,2023,repvila-rgph5_rgph.pdf,283,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Tin-Aouker,Gao,Tin-Aouker,25909,13970,11938,2023,repvila-rgph5_rgph.pdf,283,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Amastrakat,Gao,Tin-Aouker,3208,1648,1560,2023,repvila-rgph5_rgph.pdf,283,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tilemsi,Gao,Tin-Aouker,22701,12322,10379,2023,repvila-rgph5_rgph.pdf,283,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Abeibara,Kidal,Abeibara,9784,5873,3911,2023,repvila-rgph5_rgph.pdf,286,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Abeibara,Kidal,Abeibara,4325,2813,1512,2023,repvila-rgph5_rgph.pdf,286,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Boghassa,Kidal,Abeibara,3965,2153,1812,2023,repvila-rgph5_rgph.pdf,286,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tinzawatene,Kidal,Abeibara,1494,907,586,2023,repvila-rgph5_rgph.pdf,286,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Achibogho,Kidal,Achibogho,916,502,415,2023,repvila-rgph5_rgph.pdf,286,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Achibogho,Kidal,Achibogho,334,183,151,2023,repvila-rgph5_rgph.pdf,286,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Imbulal,Kidal,Achibogho,319,175,145,2023,repvila-rgph5_rgph.pdf,286,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Infalfalane,Kidal,Achibogho,263,144,119,2023,repvila-rgph5_rgph.pdf,287,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Adjelhoc,Kidal,Adjelhoc,12830,6809,6021,2023,repvila-rgph5_rgph.pdf,287,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Adjelhoc,Kidal,Adjelhoc,12376,6563,5812,2023,repvila-rgph5_rgph.pdf,287,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tadjmart,Kidal,Adjelhoc,273,145,128,2023,repvila-rgph5_rgph.pdf,289,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Taghlit,Kidal,Adjelhoc,181,101,81,2023,repvila-rgph5_rgph.pdf,289,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Anefif,Kidal,Anefif,4654,2540,2114,2023,repvila-rgph5_rgph.pdf,289,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Anefif,Kidal,Anefif,4092,2245,1847,2023,repvila-rgph5_rgph.pdf,289,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dadate,Kidal,Anefif,254,133,120,2023,repvila-rgph5_rgph.pdf,289,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Teknewene,Kidal,Anefif,308,162,146,2023,repvila-rgph5_rgph.pdf,289,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kidal,Kidal,Kidal,27925,14793,13133,2023,repvila-rgph5_rgph.pdf,289,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Agharous,Kidal,Kidal,143,75,68,2023,repvila-rgph5_rgph.pdf,289,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Essouk,Kidal,Kidal,6926,3762,3163,2023,repvila-rgph5_rgph.pdf,289,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kidal,Kidal,Kidal,20856,10955,9902,2023,repvila-rgph5_rgph.pdf,290,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Takalote,Kidal,Takalote,643,338,305,2023,repvila-rgph5_rgph.pdf,291,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Amassine,Kidal,Takalote,87,46,42,2023,repvila-rgph5_rgph.pdf,291,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Takalote,Kidal,Takalote,137,72,65,2023,repvila-rgph5_rgph.pdf,291,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tassik,Kidal,Takalote,321,169,153,2023,repvila-rgph5_rgph.pdf,291,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Touzek,Kidal,Takalote,98,52,47,2023,repvila-rgph5_rgph.pdf,291,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Tessalit,Kidal,Tessalit,7944,4292,3652,2023,repvila-rgph5_rgph.pdf,291,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Abanco,Kidal,Tessalit,697,354,344,2023,repvila-rgph5_rgph.pdf,291,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ikadhawatene,Kidal,Tessalit,495,291,205,2023,repvila-rgph5_rgph.pdf,291,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Terist,Kidal,Tessalit,89,49,40,2023,repvila-rgph5_rgph.pdf,291,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tessalit,Kidal,Tessalit,6662,3598,3064,2023,repvila-rgph5_rgph.pdf,291,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Timetrine,Kidal,Timetrine,5057,2768,2290,2023,repvila-rgph5_rgph.pdf,293,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Almahmoud,Kidal,Timetrine,623,359,265,2023,repvila-rgph5_rgph.pdf,293,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tayhotene,Kidal,Timetrine,157,77,80,2023,repvila-rgph5_rgph.pdf,293,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Timtaghene,Kidal,Timetrine,4278,2332,1945,2023,repvila-rgph5_rgph.pdf,293,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Tin-Essako,Kidal,Tin-Essako,12299,6669,5631,2023,repvila-rgph5_rgph.pdf,293,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Anagarous,Kidal,Tin-Essako,325,170,155,2023,repvila-rgph5_rgph.pdf,293,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gueljiat,Kidal,Tin-Essako,266,139,126,2023,repvila-rgph5_rgph.pdf,293,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Intadjedite,Kidal,Tin-Essako,5251,2970,2281,2023,repvila-rgph5_rgph.pdf,293,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tin-Essako,Kidal,Tin-Essako,6457,3389,3068,2023,repvila-rgph5_rgph.pdf,294,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Achouratt,Taoudenni,Achouratt,13008,7280,5728,2023,repvila-rgph5_rgph.pdf,297,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Achouratt,Taoudenni,Achouratt,611,338,273,2023,repvila-rgph5_rgph.pdf,297,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Alfacrouna,Taoudenni,Achouratt,3706,2192,1514,2023,repvila-rgph5_rgph.pdf,298,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Algatara,Taoudenni,Achouratt,2234,1324,910,2023,repvila-rgph5_rgph.pdf,298,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Almatla,Taoudenni,Achouratt,2763,1503,1260,2023,repvila-rgph5_rgph.pdf,299,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Liraka,Taoudenni,Achouratt,3694,1923,1771,2023,repvila-rgph5_rgph.pdf,299,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Al-Ourche,Taoudenni,Al-Ourche,21896,12055,9841,2023,repvila-rgph5_rgph.pdf,300,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Al-Ourche,Taoudenni,Al-Ourche,11709,6448,5261,2023,repvila-rgph5_rgph.pdf,300,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diaba,Taoudenni,Al-Ourche,1465,830,635,2023,repvila-rgph5_rgph.pdf,301,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nibkit-El Elk,Taoudenni,Al-Ourche,2272,1257,1015,2023,repvila-rgph5_rgph.pdf,302,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Oum-Laazam,Taoudenni,Al-Ourche,2521,1343,1177,2023,repvila-rgph5_rgph.pdf,302,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tamagounite,Taoudenni,Al-Ourche,1400,749,651,2023,repvila-rgph5_rgph.pdf,302,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Touwal,Taoudenni,Al-Ourche,2190,1241,949,2023,repvila-rgph5_rgph.pdf,303,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ziriba,Taoudenni,Al-Ourche,339,187,152,2023,repvila-rgph5_rgph.pdf,303,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Araouane,Taoudenni,Araouane,17788,9824,7964,2023,repvila-rgph5_rgph.pdf,303,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Achamour,Taoudenni,Araouane,2197,1218,979,2023,repvila-rgph5_rgph.pdf,303,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Araouane,Taoudenni,Araouane,2116,1102,1014,2023,repvila-rgph5_rgph.pdf,304,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,M'Back-Samna,Taoudenni,Araouane,6526,3713,2812,2023,repvila-rgph5_rgph.pdf,304,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tineguelhadje,Taoudenni,Araouane,1176,634,541,2023,repvila-rgph5_rgph.pdf,305,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Wade Lahjare,Taoudenni,Araouane,5774,3156,2618,2023,repvila-rgph5_rgph.pdf,305,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Boujbeha,Taoudenni,Boujbeha,15187,8234,6952,2023,repvila-rgph5_rgph.pdf,305,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Agouni,Taoudenni,Boujbeha,3672,1958,1714,2023,repvila-rgph5_rgph.pdf,305,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Boujbeha,Taoudenni,Boujbeha,1891,1026,865,2023,repvila-rgph5_rgph.pdf,306,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ergk-Iakhal,Taoudenni,Boujbeha,2837,1663,1174,2023,repvila-rgph5_rgph.pdf,306,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Limgassim,Taoudenni,Boujbeha,4841,2593,2248,2023,repvila-rgph5_rgph.pdf,306,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tichift,Taoudenni,Boujbeha,1946,995,950,2023,repvila-rgph5_rgph.pdf,307,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Foum-Elba,Taoudenni,Foum-Elba,15533,8504,7029,2023,repvila-rgph5_rgph.pdf,307,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Alougla,Taoudenni,Foum-Elba,5769,3387,2382,2023,repvila-rgph5_rgph.pdf,307,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bougwera,Taoudenni,Foum-Elba,1617,833,784,2023,repvila-rgph5_rgph.pdf,308,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Foum-Elba,Taoudenni,Foum-Elba,5829,3040,2789,2023,repvila-rgph5_rgph.pdf,308,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Lamhaimide,Taoudenni,Foum-Elba,2317,1243,1074,2023,repvila-rgph5_rgph.pdf,309,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Taoudenni,Taoudenni,Taoudenni,15572,8596,6976,2023,repvila-rgph5_rgph.pdf,309,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Alhank,Taoudenni,Taoudenni,5212,3027,2185,2023,repvila-rgph5_rgph.pdf,309,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Taoudenni,Taoudenni,Taoudenni,8141,4371,3770,2023,repvila-rgph5_rgph.pdf,309,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Teghaza,Taoudenni,Taoudenni,1353,724,629,2023,repvila-rgph5_rgph.pdf,311,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zouelya,Taoudenni,Taoudenni,867,474,393,2023,repvila-rgph5_rgph.pdf,311,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Anderamboukane,Menaka,Anderamboukane,35509,19288,16222,2023,repvila-rgph5_rgph.pdf,313,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Afarakrak,Menaka,Anderamboukane,1665,897,768,2023,repvila-rgph5_rgph.pdf,313,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Aladi,Menaka,Anderamboukane,3040,1639,1402,2023,repvila-rgph5_rgph.pdf,313,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Anderamboukane,Menaka,Anderamboukane,16469,8716,7753,2023,repvila-rgph5_rgph.pdf,313,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Azawak,Menaka,Anderamboukane,7529,4250,3279,2023,repvila-rgph5_rgph.pdf,315,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tamalet,Menaka,Anderamboukane,6807,3786,3021,2023,repvila-rgph5_rgph.pdf,315,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Anouzagrene,Menaka,Anouzagrene,10922,5872,5050,2023,repvila-rgph5_rgph.pdf,315,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Anouzagrene,Menaka,Anouzagrene,9080,4893,4187,2023,repvila-rgph5_rgph.pdf,316,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tissalatene,Menaka,Anouzagrene,1841,978,863,2023,repvila-rgph5_rgph.pdf,316,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Inekar,Menaka,Inekar,41338,21888,19450,2023,repvila-rgph5_rgph.pdf,316,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Aghazraghane,Menaka,Inekar,6349,3321,3028,2023,repvila-rgph5_rgph.pdf,316,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Inekar,Menaka,Inekar,20299,10918,9380,2023,repvila-rgph5_rgph.pdf,316,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tadriante,Menaka,Inekar,14690,7648,7042,2023,repvila-rgph5_rgph.pdf,317,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Inlamawane,Menaka,Inlamawane,45257,24393,20864,2023,repvila-rgph5_rgph.pdf,317,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Alata,Menaka,Inlamawane,8108,4483,3625,2023,repvila-rgph5_rgph.pdf,317,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Inagade,Menaka,Inlamawane,9510,5313,4198,2023,repvila-rgph5_rgph.pdf,318,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Inlamawane,Menaka,Inlamawane,20699,11123,9576,2023,repvila-rgph5_rgph.pdf,318,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tissouakh,Menaka,Inlamawane,6939,3474,3465,2023,repvila-rgph5_rgph.pdf,319,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Menaka,Menaka,Menaka,117487,61917,55570,2023,repvila-rgph5_rgph.pdf,319,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Assakaraye,Menaka,Menaka,25796,13164,12633,2023,repvila-rgph5_rgph.pdf,319,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Haigana,Menaka,Menaka,1749,983,766,2023,repvila-rgph5_rgph.pdf,319,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Inazole,Menaka,Menaka,6807,3601,3205,2023,repvila-rgph5_rgph.pdf,320,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Infoukaretane,Menaka,Menaka,9290,4943,4346,2023,repvila-rgph5_rgph.pdf,320,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Izgarat,Menaka,Menaka,2792,1473,1319,2023,repvila-rgph5_rgph.pdf,320,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Iziguirete,Menaka,Menaka,8352,4664,3689,2023,repvila-rgph5_rgph.pdf,320,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Menaka,Menaka,Menaka,43746,23085,20661,2023,repvila-rgph5_rgph.pdf,321,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tabankort,Menaka,Menaka,11224,5910,5314,2023,repvila-rgph5_rgph.pdf,322,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tin Abaw,Menaka,Menaka,7732,4094,3637,2023,repvila-rgph5_rgph.pdf,322,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Tidermene,Menaka,Tidermene,64005,34417,29588,2023,repvila-rgph5_rgph.pdf,322,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Chiman,Menaka,Tidermene,3098,1715,1383,2023,repvila-rgph5_rgph.pdf,322,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Inhinita,Menaka,Tidermene,15651,8088,7564,2023,repvila-rgph5_rgph.pdf,323,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Intadeyne,Menaka,Tidermene,8241,4341,3901,2023,repvila-rgph5_rgph.pdf,323,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Teguerert,Menaka,Tidermene,10938,5806,5132,2023,repvila-rgph5_rgph.pdf,323,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tidermene,Menaka,Tidermene,26076,14468,11608,2023,repvila-rgph5_rgph.pdf,324,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Bema,Nioro,Bema,77334,37801,39533,2023,repvila-rgph5_rgph.pdf,327,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bema,Nioro,Bema,41131,20132,20999,2023,repvila-rgph5_rgph.pdf,327,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fassoudebe,Nioro,Bema,8236,4161,4075,2023,repvila-rgph5_rgph.pdf,328,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Groumera,Nioro,Bema,20603,9843,10760,2023,repvila-rgph5_rgph.pdf,328,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Guedebine,Nioro,Bema,7364,3665,3699,2023,repvila-rgph5_rgph.pdf,328,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Diangounte Camara,Nioro,Diangounte Camara,83433,39838,43594,2023,repvila-rgph5_rgph.pdf,329,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diangounte Camara,Nioro,Diangounte Camara,41276,19996,21280,2023,repvila-rgph5_rgph.pdf,329,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dieoura,Nioro,Diangounte Camara,16278,7866,8412,2023,repvila-rgph5_rgph.pdf,329,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fatao,Nioro,Diangounte Camara,10925,4942,5983,2023,repvila-rgph5_rgph.pdf,330,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Lambidou,Nioro,Diangounte Camara,14953,7035,7919,2023,repvila-rgph5_rgph.pdf,330,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Diema,Nioro,Diema,118734,57782,60952,2023,repvila-rgph5_rgph.pdf,330,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dianguirde,Nioro,Diema,17728,8468,9260,2023,repvila-rgph5_rgph.pdf,330,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diema,Nioro,Diema,49935,24492,25443,2023,repvila-rgph5_rgph.pdf,331,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dioumara Koussata,Nioro,Diema,23808,11594,12214,2023,repvila-rgph5_rgph.pdf,332,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gomitradougou,Nioro,Diema,11607,5777,5830,2023,repvila-rgph5_rgph.pdf,333,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Madiga Sacko,Nioro,Diema,15656,7451,8205,2023,repvila-rgph5_rgph.pdf,333,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Nioro,Nioro,Nioro,231391,115932,115459,2023,repvila-rgph5_rgph.pdf,333,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diaye Coura,Nioro,Nioro,18185,9041,9145,2023,repvila-rgph5_rgph.pdf,333,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gadiaba Kadiel,Nioro,Nioro,18555,9919,8636,2023,repvila-rgph5_rgph.pdf,334,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gavinane,Nioro,Nioro,20597,10404,10193,2023,repvila-rgph5_rgph.pdf,334,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gogui,Nioro,Nioro,20340,9966,10374,2023,repvila-rgph5_rgph.pdf,335,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Guetema,Nioro,Nioro,16167,8103,8064,2023,repvila-rgph5_rgph.pdf,335,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nioro,Nioro,Nioro,53387,27630,25758,2023,repvila-rgph5_rgph.pdf,336,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nioro Tougoune Rangabe,Nioro,Nioro,18100,8792,9308,2023,repvila-rgph5_rgph.pdf,336,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Simbi,Nioro,Nioro,30412,14825,15587,2023,repvila-rgph5_rgph.pdf,337,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Yerere,Nioro,Nioro,24836,12094,12742,2023,repvila-rgph5_rgph.pdf,338,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Youri,Nioro,Nioro,10811,5159,5652,2023,repvila-rgph5_rgph.pdf,338,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sandare,Nioro,Sandare,68955,34085,34870,2023,repvila-rgph5_rgph.pdf,338,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Lakamane,Nioro,Sandare,22338,11107,11232,2023,repvila-rgph5_rgph.pdf,338,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sandare,Nioro,Sandare,40540,19959,20582,2023,repvila-rgph5_rgph.pdf,339,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sansankide,Nioro,Sandare,6076,3020,3056,2023,repvila-rgph5_rgph.pdf,340,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Troungoumbe,Nioro,Troungoumbe,88985,43526,45458,2023,repvila-rgph5_rgph.pdf,340,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Baniere Kore,Nioro,Troungoumbe,9827,4961,4867,2023,repvila-rgph5_rgph.pdf,340,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diabigue,Nioro,Troungoumbe,16108,7767,8341,2023,repvila-rgph5_rgph.pdf,341,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diarra,Nioro,Troungoumbe,12667,6228,6439,2023,repvila-rgph5_rgph.pdf,341,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Korera Kore,Nioro,Troungoumbe,30238,14843,15395,2023,repvila-rgph5_rgph.pdf,341,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Troungoumbe,Nioro,Troungoumbe,20145,9728,10417,2023,repvila-rgph5_rgph.pdf,342,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kita,Kita,Kita,249011,123312,125699,2023,repvila-rgph5_rgph.pdf,344,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Badia,Kita,Kita,7131,3476,3656,2023,repvila-rgph5_rgph.pdf,344,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bendougouba,Kita,Kita,19612,10033,9580,2023,repvila-rgph5_rgph.pdf,344,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Benkadi Founia,Kita,Kita,12382,6133,6249,2023,repvila-rgph5_rgph.pdf,345,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Boudofo,Kita,Kita,8776,4438,4337,2023,repvila-rgph5_rgph.pdf,345,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Djidian,Kita,Kita,23994,11895,12099,2023,repvila-rgph5_rgph.pdf,346,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kita,Kita,Kita,93166,45412,47754,2023,repvila-rgph5_rgph.pdf,346,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kita Nord,Kita,Kita,14519,7309,7210,2023,repvila-rgph5_rgph.pdf,347,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kita Ouest,Kita,Kita,24484,12125,12359,2023,repvila-rgph5_rgph.pdf,347,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Namala Guimba,Kita,Kita,21022,10681,10341,2023,repvila-rgph5_rgph.pdf,349,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Saboula,Kita,Kita,9371,4572,4799,2023,repvila-rgph5_rgph.pdf,349,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Souransan Toumouto,Kita,Kita,14554,7238,7316,2023,repvila-rgph5_rgph.pdf,350,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sagabari,Kita,Sagabari,144881,72732,72150,2023,repvila-rgph5_rgph.pdf,350,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bougaribaya,Kita,Sagabari,12051,5910,6141,2023,repvila-rgph5_rgph.pdf,350,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kokofata,Kita,Sagabari,41076,20740,20336,2023,repvila-rgph5_rgph.pdf,351,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koulou,Kita,Sagabari,22653,11366,11287,2023,repvila-rgph5_rgph.pdf,352,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tambaga,Kita,Sagabari,18593,9464,9129,2023,repvila-rgph5_rgph.pdf,352,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sébécoro,Kita,Sébécoro,107032,54887,52146,2023,repvila-rgph5_rgph.pdf,353,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kassaro,Kita,Sébécoro,33720,17283,16437,2023,repvila-rgph5_rgph.pdf,353,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kotouba,Kita,Sébécoro,8328,4155,4172,2023,repvila-rgph5_rgph.pdf,353,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Madina,Kita,Sébécoro,20847,10651,10196,2023,repvila-rgph5_rgph.pdf,354,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sébécoro,Kita,Sébécoro,44138,22797,21341,2023,repvila-rgph5_rgph.pdf,354,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sefeto,Kita,Sefeto,85598,40986,44612,2023,repvila-rgph5_rgph.pdf,355,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dindenko,Kita,Sefeto,13831,6736,7095,2023,repvila-rgph5_rgph.pdf,355,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Djougoun,Kita,Sefeto,11977,5519,6458,2023,repvila-rgph5_rgph.pdf,355,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Guemoukouraba,Kita,Sefeto,12747,5962,6785,2023,repvila-rgph5_rgph.pdf,356,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kourouninkoto,Kita,Sefeto,8088,4056,4032,2023,repvila-rgph5_rgph.pdf,356,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sefeto Nord,Kita,Sefeto,15194,7504,7690,2023,repvila-rgph5_rgph.pdf,356,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sefeto Ouest,Kita,Sefeto,23761,11210,12551,2023,repvila-rgph5_rgph.pdf,356,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sirakoro,Kita,Sirakoro,42333,21837,20496,2023,repvila-rgph5_rgph.pdf,357,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Makono,Kita,Sirakoro,15447,8077,7370,2023,repvila-rgph5_rgph.pdf,357,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Senko,Kita,Sirakoro,11323,5762,5561,2023,repvila-rgph5_rgph.pdf,357,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sirakoro,Kita,Sirakoro,15564,7998,7565,2023,repvila-rgph5_rgph.pdf,358,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Toukoto,Kita,Toukoto,43529,22231,21298,2023,repvila-rgph5_rgph.pdf,358,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kobiri,Kita,Toukoto,25276,12983,12293,2023,repvila-rgph5_rgph.pdf,358,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niantanso,Kita,Toukoto,8907,4486,4421,2023,repvila-rgph5_rgph.pdf,359,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Toukoto,Kita,Toukoto,9346,4762,4583,2023,repvila-rgph5_rgph.pdf,359,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Banco,Dioila,Banco,66748,33381,33367,2023,repvila-rgph5_rgph.pdf,362,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Banco,Dioila,Banco,42234,21077,21157,2023,repvila-rgph5_rgph.pdf,362,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Golobougou,Dioila,Banco,24514,12303,12210,2023,repvila-rgph5_rgph.pdf,363,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Beleko,Dioila,Beleko,86609,42901,43708,2023,repvila-rgph5_rgph.pdf,364,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Benkadi,Dioila,Beleko,8999,4471,4528,2023,repvila-rgph5_rgph.pdf,364,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diedougou,Dioila,Beleko,49502,24640,24862,2023,repvila-rgph5_rgph.pdf,364,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dolendougou,Dioila,Beleko,19169,9190,9979,2023,repvila-rgph5_rgph.pdf,365,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Jekafo,Dioila,Beleko,8939,4600,4339,2023,repvila-rgph5_rgph.pdf,366,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Dioila,Dioila,Dioila,168114,84564,83550,2023,repvila-rgph5_rgph.pdf,366,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Degnekoro,Dioila,Dioila,12816,6440,6376,2023,repvila-rgph5_rgph.pdf,366,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kaladougou,Dioila,Dioila,57739,28751,28988,2023,repvila-rgph5_rgph.pdf,366,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kemekafo,Dioila,Dioila,32763,16948,15815,2023,repvila-rgph5_rgph.pdf,367,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kilidougou,Dioila,Dioila,22991,11348,11643,2023,repvila-rgph5_rgph.pdf,368,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Garadougou,Dioila,Dioila,21688,11024,10664,2023,repvila-rgph5_rgph.pdf,369,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Wacoro,Dioila,Dioila,20117,10053,10064,2023,repvila-rgph5_rgph.pdf,369,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Fana,Dioila,Fana,234663,117723,116941,2023,repvila-rgph5_rgph.pdf,369,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Binko,Dioila,Fana,29483,14976,14507,2023,repvila-rgph5_rgph.pdf,369,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diouman,Dioila,Fana,28286,14502,13783,2023,repvila-rgph5_rgph.pdf,370,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Guegneka,Dioila,Fana,78473,38929,39544,2023,repvila-rgph5_rgph.pdf,370,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kerela,Dioila,Fana,17192,8535,8657,2023,repvila-rgph5_rgph.pdf,370,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nangola,Dioila,Fana,21058,10422,10636,2023,repvila-rgph5_rgph.pdf,371,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tenindougou,Dioila,Fana,25491,13027,12464,2023,repvila-rgph5_rgph.pdf,371,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zan Coulibaly,Dioila,Fana,34681,17331,17349,2023,repvila-rgph5_rgph.pdf,372,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Massigui,Dioila,Massigui,73266,36790,36476,2023,repvila-rgph5_rgph.pdf,372,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Massigui,Dioila,Massigui,56588,28293,28295,2023,repvila-rgph5_rgph.pdf,372,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niantjila,Dioila,Massigui,16678,8497,8181,2023,repvila-rgph5_rgph.pdf,374,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Mena,Dioila,Mena,37356,18205,19151,2023,repvila-rgph5_rgph.pdf,374,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diebe,Dioila,Mena,11237,5425,5812,2023,repvila-rgph5_rgph.pdf,375,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Dlondougou,Dioila,Mena,26119,12780,13339,2023,repvila-rgph5_rgph.pdf,375,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Balle,Nara,Balle,65458,32202,33256,2023,repvila-rgph5_rgph.pdf,377,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Allahina,Nara,Balle,11938,5967,5971,2023,repvila-rgph5_rgph.pdf,377,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dabo,Nara,Balle,12520,6250,6270,2023,repvila-rgph5_rgph.pdf,377,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dogofry,Nara,Balle,41000,19985,21015,2023,repvila-rgph5_rgph.pdf,377,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Dilly,Nara,Dilly,67532,35252,32280,2023,repvila-rgph5_rgph.pdf,378,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dilly,Nara,Dilly,58038,30325,27713,2023,repvila-rgph5_rgph.pdf,378,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koronga,Nara,Dilly,9494,4927,4567,2023,repvila-rgph5_rgph.pdf,381,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Fallou,Nara,Fallou,35237,17419,17818,2023,repvila-rgph5_rgph.pdf,382,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Digan,Nara,Fallou,13299,6551,6748,2023,repvila-rgph5_rgph.pdf,382,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fallou,Nara,Fallou,21938,10868,11070,2023,repvila-rgph5_rgph.pdf,382,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Guire,Nara,Guire,18391,9202,9189,2023,repvila-rgph5_rgph.pdf,383,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Boudjiguire,Nara,Guire,4672,2288,2385,2023,repvila-rgph5_rgph.pdf,383,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Guire,Nara,Guire,13719,6914,6805,2023,repvila-rgph5_rgph.pdf,384,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Mourdiah,Nara,Mourdiah,34478,17582,16896,2023,repvila-rgph5_rgph.pdf,384,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Madina-Kagoro,Nara,Mourdiah,10732,5485,5247,2023,repvila-rgph5_rgph.pdf,384,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niamana,Nara,Mourdiah,23746,12097,11649,2023,repvila-rgph5_rgph.pdf,385,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Nara,Nara,Nara,82488,40222,42266,2023,repvila-rgph5_rgph.pdf,386,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gueneibe,Nara,Nara,12514,6151,6363,2023,repvila-rgph5_rgph.pdf,386,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nara,Nara,Nara,48655,23628,25027,2023,repvila-rgph5_rgph.pdf,387,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouagadou,Nara,Nara,21320,10443,10877,2023,repvila-rgph5_rgph.pdf,387,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Bougouni,Bougouni,Bougouni,339574,171292,168282,2023,repvila-rgph5_rgph.pdf,390,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bougouni,Bougouni,Bougouni,111150,55421,55729,2023,repvila-rgph5_rgph.pdf,390,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Danou,Bougouni,Bougouni,17870,9148,8722,2023,repvila-rgph5_rgph.pdf,391,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Faradiele,Bougouni,Bougouni,4606,2292,2314,2023,repvila-rgph5_rgph.pdf,391,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Faragouaran,Bougouni,Bougouni,14065,6906,7159,2023,repvila-rgph5_rgph.pdf,392,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Keleya,Bougouni,Bougouni,26311,13341,12969,2023,repvila-rgph5_rgph.pdf,392,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kokele,Bougouni,Bougouni,8867,4576,4290,2023,repvila-rgph5_rgph.pdf,393,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kola,Bougouni,Bougouni,11990,6136,5855,2023,repvila-rgph5_rgph.pdf,393,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kouroulamini,Bougouni,Bougouni,7432,3925,3508,2023,repvila-rgph5_rgph.pdf,394,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouroun,Bougouni,Bougouni,8528,4336,4192,2023,repvila-rgph5_rgph.pdf,394,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sido,Bougouni,Bougouni,33040,16818,16222,2023,repvila-rgph5_rgph.pdf,394,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Syen Toula,Bougouni,Bougouni,15006,7755,7251,2023,repvila-rgph5_rgph.pdf,395,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tiemala Banimonotie,Bougouni,Bougouni,26771,13611,13159,2023,repvila-rgph5_rgph.pdf,396,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zantiebougou,Bougouni,Bougouni,53938,27026,26912,2023,repvila-rgph5_rgph.pdf,397,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Dogo,Bougouni,Dogo,74467,38131,36335,2023,repvila-rgph5_rgph.pdf,398,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dogo,Bougouni,Dogo,49155,24932,24223,2023,repvila-rgph5_rgph.pdf,398,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Meridiela,Bougouni,Dogo,25312,13200,12112,2023,repvila-rgph5_rgph.pdf,401,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Fakola,Bougouni,Fakola,75825,37475,38350,2023,repvila-rgph5_rgph.pdf,401,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bougoula,Bougouni,Fakola,9571,4720,4851,2023,repvila-rgph5_rgph.pdf,402,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fakola,Bougouni,Fakola,44021,21900,22121,2023,repvila-rgph5_rgph.pdf,402,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Farako,Bougouni,Fakola,22232,10855,11377,2023,repvila-rgph5_rgph.pdf,402,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Garalo,Bougouni,Garalo,130248,65017,65231,2023,repvila-rgph5_rgph.pdf,403,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bladie-Tiemala,Bougouni,Garalo,8039,3910,4128,2023,repvila-rgph5_rgph.pdf,403,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Defina,Bougouni,Garalo,13617,6765,6852,2023,repvila-rgph5_rgph.pdf,403,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Garalo,Bougouni,Garalo,49804,24808,24996,2023,repvila-rgph5_rgph.pdf,403,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sibirila,Bougouni,Garalo,32105,16154,15952,2023,repvila-rgph5_rgph.pdf,405,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Yinindougou,Bougouni,Garalo,10562,5364,5199,2023,repvila-rgph5_rgph.pdf,406,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Yiridougou,Bougouni,Garalo,16121,8017,8104,2023,repvila-rgph5_rgph.pdf,406,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kadiana,Bougouni,Kadiana,68246,34059,34187,2023,repvila-rgph5_rgph.pdf,407,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kadiana,Bougouni,Kadiana,31478,15687,15791,2023,repvila-rgph5_rgph.pdf,407,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nangalasso,Bougouni,Kadiana,20441,10230,10210,2023,repvila-rgph5_rgph.pdf,407,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tiongui,Bougouni,Kadiana,16327,8142,8186,2023,repvila-rgph5_rgph.pdf,408,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kolondieba,Bougouni,Kolondieba,171177,85328,85849,2023,repvila-rgph5_rgph.pdf,408,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kebila,Bougouni,Kolondieba,45307,22365,22942,2023,repvila-rgph5_rgph.pdf,408,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kolondieba,Bougouni,Kolondieba,83606,41970,41636,2023,repvila-rgph5_rgph.pdf,409,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kolosso,Bougouni,Kolondieba,10920,5438,5482,2023,repvila-rgph5_rgph.pdf,412,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Mena,Bougouni,Kolondieba,11038,5552,5486,2023,repvila-rgph5_rgph.pdf,412,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Golodiana,Bougouni,Kolondieba,10838,5287,5551,2023,repvila-rgph5_rgph.pdf,413,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tousseguela,Bougouni,Kolondieba,9468,4716,4753,2023,repvila-rgph5_rgph.pdf,413,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Koumantou,Bougouni,Koumantou,146709,74709,72000,2023,repvila-rgph5_rgph.pdf,413,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Debelin,Bougouni,Koumantou,12251,6221,6029,2023,repvila-rgph5_rgph.pdf,413,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Domba,Bougouni,Koumantou,19610,10026,9584,2023,repvila-rgph5_rgph.pdf,414,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koumantou,Bougouni,Koumantou,71563,36178,35385,2023,repvila-rgph5_rgph.pdf,414,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sanso,Bougouni,Koumantou,27291,14100,13190,2023,repvila-rgph5_rgph.pdf,416,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Wola,Bougouni,Koumantou,15994,8183,7811,2023,repvila-rgph5_rgph.pdf,416,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Ouelessebougou,Bougouni,Ouelessebougou,114236,57599,56637,2023,repvila-rgph5_rgph.pdf,417,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Faraba,Bougouni,Ouelessebougou,19191,9848,9342,2023,repvila-rgph5_rgph.pdf,417,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouelessebougou,Bougouni,Ouelessebougou,80843,40321,40522,2023,repvila-rgph5_rgph.pdf,417,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sanankoro Djitoumou,Bougouni,Ouelessebougou,14202,7430,6772,2023,repvila-rgph5_rgph.pdf,419,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Selingue,Bougouni,Selingue,144782,74082,70700,2023,repvila-rgph5_rgph.pdf,420,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Baya,Bougouni,Selingue,51011,25838,25173,2023,repvila-rgph5_rgph.pdf,420,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kourouba,Bougouni,Selingue,15768,7986,7782,2023,repvila-rgph5_rgph.pdf,420,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niagadina,Bougouni,Selingue,10505,5263,5242,2023,repvila-rgph5_rgph.pdf,421,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sankarani,Bougouni,Selingue,12087,6234,5853,2023,repvila-rgph5_rgph.pdf,421,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Selefougou,Bougouni,Selingue,14717,7940,6777,2023,repvila-rgph5_rgph.pdf,421,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tagandougou,Bougouni,Selingue,28471,14677,13794,2023,repvila-rgph5_rgph.pdf,421,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tiakadougou Dialakoro,Bougouni,Selingue,12222,6144,6078,2023,repvila-rgph5_rgph.pdf,421,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Yanfolila,Bougouni,Yanfolila,284304,145154,139150,2023,repvila-rgph5_rgph.pdf,422,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bolo-Fouta,Bougouni,Yanfolila,6571,3355,3216,2023,repvila-rgph5_rgph.pdf,422,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Djallon-Foula,Bougouni,Yanfolila,17450,8812,8638,2023,repvila-rgph5_rgph.pdf,422,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Djiguiya De Koloni,Bougouni,Yanfolila,9443,4840,4603,2023,repvila-rgph5_rgph.pdf,422,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gouanan,Bougouni,Yanfolila,42600,21831,20769,2023,repvila-rgph5_rgph.pdf,423,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gouandiaka,Bougouni,Yanfolila,61861,31685,30176,2023,repvila-rgph5_rgph.pdf,424,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koussan,Bougouni,Yanfolila,18463,9675,8787,2023,repvila-rgph5_rgph.pdf,425,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sere Moussa Ani Samou De Siekorole,Bougouni,Yanfolila,25896,13275,12621,2023,repvila-rgph5_rgph.pdf,426,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Wassoulou-Balle,Bougouni,Yanfolila,83677,42274,41404,2023,repvila-rgph5_rgph.pdf,426,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Yallankoro-Soloba,Bougouni,Yanfolila,18343,9407,8936,2023,repvila-rgph5_rgph.pdf,428,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Konseguela,Koutiala,Konseguela,71855,35296,36559,2023,repvila-rgph5_rgph.pdf,430,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diedougou,Koutiala,Konseguela,9480,4551,4928,2023,repvila-rgph5_rgph.pdf,430,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Konina,Koutiala,Konseguela,20723,10570,10153,2023,repvila-rgph5_rgph.pdf,430,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Konseguela,Koutiala,Konseguela,41653,20174,21478,2023,repvila-rgph5_rgph.pdf,430,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kouniana,Koutiala,Kouniana,66643,32884,33759,2023,repvila-rgph5_rgph.pdf,431,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gouadji Kao,Koutiala,Kouniana,8616,4152,4464,2023,repvila-rgph5_rgph.pdf,431,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koromo,Koutiala,Kouniana,15720,7872,7848,2023,repvila-rgph5_rgph.pdf,431,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kouniana,Koutiala,Kouniana,4802,2381,2421,2023,repvila-rgph5_rgph.pdf,431,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niantaga,Koutiala,Kouniana,9760,4661,5099,2023,repvila-rgph5_rgph.pdf,431,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sorobasso,Koutiala,Kouniana,10347,5084,5264,2023,repvila-rgph5_rgph.pdf,432,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zanfigue,Koutiala,Kouniana,17398,8734,8664,2023,repvila-rgph5_rgph.pdf,432,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Koury,Koutiala,Koury,95364,46591,48773,2023,repvila-rgph5_rgph.pdf,432,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koury,Koutiala,Koury,62865,30842,32023,2023,repvila-rgph5_rgph.pdf,432,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ourikela,Koutiala,Koury,32500,15750,16750,2023,repvila-rgph5_rgph.pdf,433,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Koutiala,Koutiala,Koutiala,461607,226535,235073,2023,repvila-rgph5_rgph.pdf,433,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diaramana,Koutiala,Koutiala,25613,12744,12869,2023,repvila-rgph5_rgph.pdf,433,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koutiala,Koutiala,Koutiala,214271,105921,108350,2023,repvila-rgph5_rgph.pdf,434,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Logouana,Koutiala,Koutiala,9245,4443,4802,2023,repvila-rgph5_rgph.pdf,435,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nafanga,Koutiala,Koutiala,10877,5259,5618,2023,repvila-rgph5_rgph.pdf,435,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nampe,Koutiala,Koutiala,9473,4631,4841,2023,repvila-rgph5_rgph.pdf,435,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Golonianasso,Koutiala,Koutiala,24068,11620,12448,2023,repvila-rgph5_rgph.pdf,435,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Goutjina,Koutiala,Koutiala,56799,27778,29020,2023,repvila-rgph5_rgph.pdf,436,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sincina,Koutiala,Koutiala,50934,25185,25749,2023,repvila-rgph5_rgph.pdf,436,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Songo-Doubacore,Koutiala,Koutiala,21058,10324,10733,2023,repvila-rgph5_rgph.pdf,436,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Songoua,Koutiala,Koutiala,8698,4151,4547,2023,repvila-rgph5_rgph.pdf,437,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Yognogo,Koutiala,Koutiala,6236,2979,3257,2023,repvila-rgph5_rgph.pdf,437,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zebala,Koutiala,Koutiala,24336,11499,12837,2023,repvila-rgph5_rgph.pdf,437,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Molobala,Koutiala,Molobala,90767,44440,46327,2023,repvila-rgph5_rgph.pdf,437,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diouradougou Kafo,Koutiala,Molobala,12535,6242,6293,2023,repvila-rgph5_rgph.pdf,438,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gouadjie Sougouna,Koutiala,Molobala,18839,9389,9450,2023,repvila-rgph5_rgph.pdf,438,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kapala,Koutiala,Molobala,11121,5447,5674,2023,repvila-rgph5_rgph.pdf,438,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kolonigue,Koutiala,Molobala,28553,13865,14688,2023,repvila-rgph5_rgph.pdf,438,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koningue,Koutiala,Molobala,19720,9497,10223,2023,repvila-rgph5_rgph.pdf,439,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,M'Pessoba,Koutiala,M'Pessoba,159120,76728,82392,2023,repvila-rgph5_rgph.pdf,439,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fakolo,Koutiala,M'Pessoba,14495,7065,7430,2023,repvila-rgph5_rgph.pdf,439,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kafo Faboli,Koutiala,M'Pessoba,10765,5256,5509,2023,repvila-rgph5_rgph.pdf,439,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Karagouana Malle,Koutiala,M'Pessoba,10658,5235,5423,2023,repvila-rgph5_rgph.pdf,440,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Miena,Koutiala,M'Pessoba,37720,18304,19416,2023,repvila-rgph5_rgph.pdf,440,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,M'Pessoba,Koutiala,M'Pessoba,57784,27665,30119,2023,repvila-rgph5_rgph.pdf,440,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Tossoni,Koutiala,M'Pessoba,8310,4057,4253,2023,repvila-rgph5_rgph.pdf,441,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tao,Koutiala,M'Pessoba,8101,3768,4333,2023,repvila-rgph5_rgph.pdf,441,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zanina,Koutiala,M'Pessoba,11287,5377,5910,2023,repvila-rgph5_rgph.pdf,441,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Yorosso,Koutiala,Yorosso,150118,73716,76402,2023,repvila-rgph5_rgph.pdf,441,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Boura,Koutiala,Yorosso,27418,13678,13739,2023,repvila-rgph5_rgph.pdf,441,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Karangana,Koutiala,Yorosso,20864,9863,11001,2023,repvila-rgph5_rgph.pdf,442,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koumbia,Koutiala,Yorosso,9303,4671,4632,2023,repvila-rgph5_rgph.pdf,443,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Mahou,Koutiala,Yorosso,18105,9011,9093,2023,repvila-rgph5_rgph.pdf,443,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Yorosso,Koutiala,Yorosso,30649,15093,15556,2023,repvila-rgph5_rgph.pdf,444,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Zangasso,Koutiala,Zangasso,58486,28695,29791,2023,repvila-rgph5_rgph.pdf,445,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fagui,Koutiala,Zangasso,13783,6875,6908,2023,repvila-rgph5_rgph.pdf,445,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sinkolo,Koutiala,Zangasso,19300,9417,9882,2023,repvila-rgph5_rgph.pdf,445,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Zangasso,Koutiala,Zangasso,25403,12402,13001,2023,repvila-rgph5_rgph.pdf,445,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Fangasso,San,Fangasso,71722,36260,35462,2023,repvila-rgph5_rgph.pdf,448,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fangasso,San,Fangasso,30259,15094,15165,2023,repvila-rgph5_rgph.pdf,448,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouan,San,Fangasso,12165,6184,5981,2023,repvila-rgph5_rgph.pdf,449,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Timissa,San,Fangasso,29298,14983,14316,2023,repvila-rgph5_rgph.pdf,450,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kimparana,San,Kimparana,140235,71242,68993,2023,repvila-rgph5_rgph.pdf,451,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dah,San,Kimparana,18489,9634,8855,2023,repvila-rgph5_rgph.pdf,451,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diakourouna,San,Kimparana,12570,6289,6280,2023,repvila-rgph5_rgph.pdf,452,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kaniegue,San,Kimparana,7974,4096,3878,2023,repvila-rgph5_rgph.pdf,453,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Karaba,San,Kimparana,10134,5100,5034,2023,repvila-rgph5_rgph.pdf,453,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kassorola,San,Kimparana,21317,10829,10489,2023,repvila-rgph5_rgph.pdf,454,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kava,San,Kimparana,19624,9936,9688,2023,repvila-rgph5_rgph.pdf,455,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Moribila,San,Kimparana,13005,6291,6713,2023,repvila-rgph5_rgph.pdf,456,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sourountouna,San,Kimparana,17566,9043,8524,2023,repvila-rgph5_rgph.pdf,456,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tourakolomba,San,Kimparana,9832,5053,4779,2023,repvila-rgph5_rgph.pdf,457,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Waki,San,Kimparana,9725,4971,4754,2023,repvila-rgph5_rgph.pdf,458,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Mandiakuy,San,Mandiakuy,86188,44737,41451,2023,repvila-rgph5_rgph.pdf,458,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diora,San,Mandiakuy,17871,9283,8589,2023,repvila-rgph5_rgph.pdf,458,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Mafoune,San,Mandiakuy,24282,12541,11741,2023,repvila-rgph5_rgph.pdf,459,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Mandiakuy,San,Mandiakuy,24416,12559,11857,2023,repvila-rgph5_rgph.pdf,460,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sanekuy,San,Mandiakuy,19619,10355,9264,2023,repvila-rgph5_rgph.pdf,461,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,San,San,San,220441,112417,108024,2023,repvila-rgph5_rgph.pdf,462,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Baramandougou,San,San,11819,5913,5906,2023,repvila-rgph5_rgph.pdf,462,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Djeguena,San,San,6288,3170,3118,2023,repvila-rgph5_rgph.pdf,462,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fion,San,San,8872,4451,4421,2023,repvila-rgph5_rgph.pdf,463,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Goa,San,San,12212,6144,6067,2023,repvila-rgph5_rgph.pdf,463,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niasso,San,San,15376,7841,7535,2023,repvila-rgph5_rgph.pdf,464,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,San,San,San,119681,60891,58790,2023,repvila-rgph5_rgph.pdf,465,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Somo,San,San,4648,2340,2308,2023,repvila-rgph5_rgph.pdf,465,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tene,San,San,30067,15732,14335,2023,repvila-rgph5_rgph.pdf,465,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Teneni,San,San,11479,5935,5544,2023,repvila-rgph5_rgph.pdf,466,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sy,San,Sy,57253,29015,28237,2023,repvila-rgph5_rgph.pdf,467,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouolon,San,Sy,16217,8338,7880,2023,repvila-rgph5_rgph.pdf,467,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Siadougou,San,Sy,24693,12344,12349,2023,repvila-rgph5_rgph.pdf,467,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sy,San,Sy,16342,8334,8009,2023,repvila-rgph5_rgph.pdf,468,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Tominian,San,Tominian,111602,57375,54228,2023,repvila-rgph5_rgph.pdf,468,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Benena,San,Tominian,25086,13010,12075,2023,repvila-rgph5_rgph.pdf,468,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koula,San,Tominian,21855,11244,10612,2023,repvila-rgph5_rgph.pdf,469,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Lanfiala,San,Tominian,12132,6210,5922,2023,repvila-rgph5_rgph.pdf,471,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tominian,San,Tominian,35355,18048,17308,2023,repvila-rgph5_rgph.pdf,471,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Yasso,San,Tominian,17174,8864,8310,2023,repvila-rgph5_rgph.pdf,473,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Yangasso,San,Yangasso,122174,61332,60842,2023,repvila-rgph5_rgph.pdf,473,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dieli,San,Yangasso,16512,8437,8075,2023,repvila-rgph5_rgph.pdf,473,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Fani,San,Yangasso,20125,10004,10121,2023,repvila-rgph5_rgph.pdf,475,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kazangasso,San,Yangasso,12207,6007,6199,2023,repvila-rgph5_rgph.pdf,475,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Korodougou,San,Yangasso,16359,8071,8287,2023,repvila-rgph5_rgph.pdf,476,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koulandougou,San,Yangasso,5915,3057,2858,2023,repvila-rgph5_rgph.pdf,476,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niamana,San,Yangasso,10155,5134,5020,2023,repvila-rgph5_rgph.pdf,477,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Torosso,San,Yangasso,10248,5261,4987,2023,repvila-rgph5_rgph.pdf,477,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Yangasso,San,Yangasso,30654,15360,15295,2023,repvila-rgph5_rgph.pdf,478,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Boni,Douentza,Boni,68919,35283,33636,2023,repvila-rgph5_rgph.pdf,481,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Haire,Douentza,Boni,46173,23638,22534,2023,repvila-rgph5_rgph.pdf,481,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Nokara,Douentza,Boni,13532,6928,6604,2023,repvila-rgph5_rgph.pdf,481,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tabi,Douentza,Boni,9214,4717,4497,2023,repvila-rgph5_rgph.pdf,482,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Bore,Douentza,Bore,34867,19119,15749,2023,repvila-rgph5_rgph.pdf,482,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dangol-Bore,Douentza,Bore,22843,12533,10310,2023,repvila-rgph5_rgph.pdf,482,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Doumbara,Douentza,Bore,8207,4495,3713,2023,repvila-rgph5_rgph.pdf,483,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,N'Doumpa,Douentza,Bore,3817,2090,1726,2023,repvila-rgph5_rgph.pdf,483,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Douentza,Douentza,Douentza,158457,79855,78602,2023,repvila-rgph5_rgph.pdf,483,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dallah,Douentza,Douentza,23060,11806,11254,2023,repvila-rgph5_rgph.pdf,483,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Debere,Douentza,Douentza,14520,7602,6918,2023,repvila-rgph5_rgph.pdf,484,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dianwely,Douentza,Douentza,9497,4698,4800,2023,repvila-rgph5_rgph.pdf,484,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Douentza,Douentza,Douentza,45099,22804,22294,2023,repvila-rgph5_rgph.pdf,484,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gandamia,Douentza,Douentza,8807,4509,4298,2023,repvila-rgph5_rgph.pdf,485,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kerena,Douentza,Douentza,6566,3362,3205,2023,repvila-rgph5_rgph.pdf,485,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Korarou,Douentza,Douentza,9941,4864,5077,2023,repvila-rgph5_rgph.pdf,485,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koubewel Koundia,Douentza,Douentza,18591,9141,9450,2023,repvila-rgph5_rgph.pdf,485,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Petaka,Douentza,Douentza,7112,3623,3489,2023,repvila-rgph5_rgph.pdf,486,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tedie,Douentza,Douentza,15264,7447,7817,2023,repvila-rgph5_rgph.pdf,486,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Hombori,Douentza,Hombori,32777,16780,15997,2023,repvila-rgph5_rgph.pdf,487,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Gallou,Douentza,Hombori,5214,2669,2545,2023,repvila-rgph5_rgph.pdf,487,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Hombori,Douentza,Hombori,27563,14111,13452,2023,repvila-rgph5_rgph.pdf,487,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Mondoro,Douentza,Mondoro,89989,46070,43919,2023,repvila-rgph5_rgph.pdf,487,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Boulkessi,Douentza,Mondoro,10649,5452,5197,2023,repvila-rgph5_rgph.pdf,488,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Mondoro,Douentza,Mondoro,38695,19810,18885,2023,repvila-rgph5_rgph.pdf,488,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Niagassadiou,Douentza,Mondoro,40645,20809,19837,2023,repvila-rgph5_rgph.pdf,488,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,N'Gouma,Douentza,N'Gouma,61170,31316,29854,2023,repvila-rgph5_rgph.pdf,488,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Djaptodji,Douentza,N'Gouma,33639,17222,16417,2023,repvila-rgph5_rgph.pdf,489,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kanioume,Douentza,N'Gouma,11246,5757,5488,2023,repvila-rgph5_rgph.pdf,490,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Takouti,Douentza,N'Gouma,16285,8337,7948,2023,repvila-rgph5_rgph.pdf,490,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Bandiagara,Bandiagara,Bandiagara,230093,114582,115511,2023,repvila-rgph5_rgph.pdf,493,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bandiagara,Bandiagara,Bandiagara,30916,15791,15125,2023,repvila-rgph5_rgph.pdf,493,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bara Sara,Bandiagara,Bandiagara,24739,12221,12518,2023,repvila-rgph5_rgph.pdf,493,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dandoli,Bandiagara,Bandiagara,12670,6283,6387,2023,repvila-rgph5_rgph.pdf,494,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Doucombo,Bandiagara,Bandiagara,30572,15102,15470,2023,repvila-rgph5_rgph.pdf,494,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dourou,Bandiagara,Bandiagara,25664,13101,12563,2023,repvila-rgph5_rgph.pdf,495,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Pelou,Bandiagara,Bandiagara,4775,2285,2489,2023,repvila-rgph5_rgph.pdf,496,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Pignari,Bandiagara,Bandiagara,24608,12156,12452,2023,repvila-rgph5_rgph.pdf,497,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Pignari Bana,Bandiagara,Bandiagara,43154,21318,21836,2023,repvila-rgph5_rgph.pdf,497,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Soroly,Bandiagara,Bandiagara,10273,5099,5174,2023,repvila-rgph5_rgph.pdf,498,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Timniri,Bandiagara,Bandiagara,22722,11224,11497,2023,repvila-rgph5_rgph.pdf,498,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Bankass,Bandiagara,Bankass,117846,59295,58551,2023,repvila-rgph5_rgph.pdf,500,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bankass,Bandiagara,Bankass,45739,23361,22378,2023,repvila-rgph5_rgph.pdf,500,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dimbal Habbe,Bandiagara,Bankass,25593,12662,12932,2023,repvila-rgph5_rgph.pdf,501,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kani-Bonzon,Bandiagara,Bankass,19346,9917,9430,2023,repvila-rgph5_rgph.pdf,501,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Segue,Bandiagara,Bankass,27167,13356,13811,2023,repvila-rgph5_rgph.pdf,502,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Diallassagou,Bandiagara,Diallassagou,96516,47600,48915,2023,repvila-rgph5_rgph.pdf,504,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diallassagou,Bandiagara,Diallassagou,22535,11248,11288,2023,repvila-rgph5_rgph.pdf,504,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koulogon Habe,Bandiagara,Diallassagou,18254,9011,9242,2023,repvila-rgph5_rgph.pdf,505,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Lessagou Habe,Bandiagara,Diallassagou,15545,7541,8004,2023,repvila-rgph5_rgph.pdf,505,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Soubala,Bandiagara,Diallassagou,15525,7454,8071,2023,repvila-rgph5_rgph.pdf,506,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Tori,Bandiagara,Diallassagou,24657,12346,12311,2023,repvila-rgph5_rgph.pdf,506,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kani,Bandiagara,Kani,36755,18133,18622,2023,repvila-rgph5_rgph.pdf,507,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Menthely,Bandiagara,Kani,7598,3768,3830,2023,repvila-rgph5_rgph.pdf,507,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouroli,Bandiagara,Kani,6808,3261,3546,2023,repvila-rgph5_rgph.pdf,507,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sal,Bandiagara,Kani,3482,1717,1764,2023,repvila-rgph5_rgph.pdf,508,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Wadouba,Bandiagara,Kani,18867,9386,9481,2023,repvila-rgph5_rgph.pdf,508,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Kendie,Bandiagara,Kendie,64193,31844,32349,2023,repvila-rgph5_rgph.pdf,509,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Borko,Bandiagara,Kendie,6846,3382,3464,2023,repvila-rgph5_rgph.pdf,509,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dogani Bere,Bandiagara,Kendie,6894,3418,3476,2023,repvila-rgph5_rgph.pdf,509,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kende,Bandiagara,Kendie,8280,4137,4143,2023,repvila-rgph5_rgph.pdf,509,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kendie,Bandiagara,Kendie,30838,15308,15530,2023,repvila-rgph5_rgph.pdf,509,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Lowol Gueou,Bandiagara,Kendie,11334,5599,5735,2023,repvila-rgph5_rgph.pdf,511,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Koro,Bandiagara,Koro,508152,255197,252955,2023,repvila-rgph5_rgph.pdf,511,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bamba,Bandiagara,Koro,17986,9033,8953,2023,repvila-rgph5_rgph.pdf,511,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Barapireli,Bandiagara,Koro,14748,7429,7319,2023,repvila-rgph5_rgph.pdf,512,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Bondo,Bandiagara,Koro,26172,13190,12982,2023,repvila-rgph5_rgph.pdf,513,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diankabou,Bandiagara,Koro,17231,8654,8578,2023,repvila-rgph5_rgph.pdf,514,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dinangourou,Bandiagara,Koro,39151,19662,19489,2023,repvila-rgph5_rgph.pdf,514,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Dioungani,Bandiagara,Koro,38825,19498,19327,2023,repvila-rgph5_rgph.pdf,515,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Kassa,Bandiagara,Koro,13251,6655,6596,2023,repvila-rgph5_rgph.pdf,517,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koporo Pen,Bandiagara,Koro,28330,14299,14032,2023,repvila-rgph5_rgph.pdf,518,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koporokendie Na,Bandiagara,Koro,28683,14469,14213,2023,repvila-rgph5_rgph.pdf,519,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Koro,Bandiagara,Koro,100795,50746,50049,2023,repvila-rgph5_rgph.pdf,519,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Madougou,Bandiagara,Koro,29704,14845,14859,2023,repvila-rgph5_rgph.pdf,522,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Pel Maoude,Bandiagara,Koro,20487,10328,10159,2023,repvila-rgph5_rgph.pdf,523,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Yoro,Bandiagara,Koro,51890,26059,25830,2023,repvila-rgph5_rgph.pdf,523,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Youdiou,Bandiagara,Koro,20557,10359,10198,2023,repvila-rgph5_rgph.pdf,523,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Ningari,Bandiagara,Ningari,68197,32479,35718,2023,repvila-rgph5_rgph.pdf,524,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Diamnati,Bandiagara,Ningari,19763,9582,10181,2023,repvila-rgph5_rgph.pdf,524,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Metoumou,Bandiagara,Ningari,21324,10133,11191,2023,repvila-rgph5_rgph.pdf,524,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ondougou,Bandiagara,Ningari,9963,4681,5281,2023,repvila-rgph5_rgph.pdf,525,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Segue Ire,Bandiagara,Ningari,17147,8082,9065,2023,repvila-rgph5_rgph.pdf,526,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sangha,Bandiagara,Sangha,37810,18862,18948,2023,repvila-rgph5_rgph.pdf,526,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Iréli,Bandiagara,Sangha,17908,8934,8974,2023,repvila-rgph5_rgph.pdf,526,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sangha,Bandiagara,Sangha,19902,9928,9973,2023,repvila-rgph5_rgph.pdf,528,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+cercle,Sokoura,Bandiagara,Sokoura,110662,55297,55365,2023,repvila-rgph5_rgph.pdf,528,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Baye,Bandiagara,Sokoura,38345,19135,19210,2023,repvila-rgph5_rgph.pdf,528,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Ouenkoro,Bandiagara,Sokoura,28761,14352,14409,2023,repvila-rgph5_rgph.pdf,530,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+commune,Sokoura,Bandiagara,Sokoura,43555,21810,21746,2023,repvila-rgph5_rgph.pdf,530,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+arrondissement,1,District de Bamako,1,957162,477338,479824,2023,repvila-rgph5_rgph.pdf,534,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+arrondissement,2,District de Bamako,2,183312,90205,93107,2023,repvila-rgph5_rgph.pdf,534,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+arrondissement,3,District de Bamako,3,180815,89028,91786,2023,repvila-rgph5_rgph.pdf,535,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+arrondissement,4,District de Bamako,4,604000,298613,305387,2023,repvila-rgph5_rgph.pdf,536,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+arrondissement,5,District de Bamako,5,618321,304112,314209,2023,repvila-rgph5_rgph.pdf,536,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+arrondissement,6,District de Bamako,6,1157480,575856,581624,2023,repvila-rgph5_rgph.pdf,537,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
+arrondissement,7,District de Bamako,7,468915,230224,238691,2023,repvila-rgph5_rgph.pdf,537,pdftotext + regex; contrôles de totaux requis,EXTRACTED_REVIEW_REQUIRED
